@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: senthurkrishnan/green-garments-globe
+  branch: main
+  base_url: https://YOUR-CLOUDFLARE-AUTH-WORKER.workers.dev
+  auth_endpoint: auth
+media_folder: assets/uploads
+public_folder: /assets/uploads
+site_url: https://www.greengarmentsglobe.co.in
+collections:
+  - name: portfolio
+    label: Product Portfolio
+    files:
+      - name: catalogue
+        label: Product Catalogue
+        file: data/catalogue.json
+        format: json
+        fields:
+          - name: products
+            label: Products
+            widget: list
+            fields:
+              - { name: id, label: ID, widget: string }
+              - { name: name, label: Product name, widget: string }
+              - name: category
+                label: Category
+                widget: select
+                options: [Men, Women, Kids, Infants]
+              - { name: image, label: Product photo, widget: image }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: featured, label: Featured, widget: boolean, default: false }
