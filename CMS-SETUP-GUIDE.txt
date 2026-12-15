@@ -1,0 +1,28 @@
+GREEN GARMENTS GLOBE — WEBSITE PACKAGE
+=====================================
+
+Included: responsive GGG website; 147 optimised product/sample photos; Men, Women, Kids and Infants filters; editable JSON catalogue; Sveltia CMS starter at /admin/.
+
+STATUS: Prepared package only. It is not yet live. CMS authentication worker and hosting deployment remain to be configured.
+
+UPLOAD TO GITHUB
+1. Extract this ZIP.
+2. Open https://github.com/senthurkrishnan/green-garments-globe
+3. Add file > Upload files. Upload the CONTENTS of the extracted folder, preserving the assets/, data/ and admin/ folders.
+4. Commit to main. Verify index.html and the folders are visible in the repository.
+
+HOSTING
+Connect the GitHub repository to Cloudflare Pages. Choose None framework, leave build command blank, and set build output directory to /. Add greengarmentsglobe.co.in and www.greengarmentsglobe.co.in as custom domains. Follow Cloudflare DNS instructions in GoDaddy. Preserve existing MX/TXT/email DNS records.
+
+CMS / ADMIN
+Admin URL after deployment: https://www.greengarmentsglobe.co.in/admin/
+CMS config is admin/config.yml. It is preconfigured for senthurkrishnan/green-garments-globe. Replace YOUR-CLOUDFLARE-AUTH-WORKER with the deployed Sveltia CMS GitHub authentication worker URL. Set up the worker following the current official Sveltia CMS authenticator instructions. Restrict GitHub repository access to your account and trusted editors. GitHub sign-in will protect the dashboard.
+
+EDITING
+In /admin/ choose Product Portfolio > Product Catalogue. Add, edit or remove product entries. Upload a photo in the Product photo field, choose category, update name and description, then save/publish. Uploaded media is stored under assets/uploads.
+
+CONTACT
+sentur@greengarmentsglobe.co.in | WhatsApp +91 88700 14134 | Tiruppur, Tamil Nadu, India
+
+IMAGE RIGHTS
+The gallery uses photos from your supplied Photographs.zip. Some samples show third-party character artwork/trademarks. Confirm you have rights/permissions before public display or commercial production. A notice is included on the site.
