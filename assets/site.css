@@ -65,3 +65,14 @@
 .preview-copy>p:not(.section-kicker){font-size:12px;line-height:1.8;color:#718075}
 .preview-close{position:absolute;right:14px;top:10px;width:38px;height:38px;border:0;border-radius:50%;background:#eef2eb;color:#173629;font-size:25px;cursor:pointer;z-index:2}
 @media(max-width:650px){.product-preview[open]{grid-template-columns:1fr;max-height:90vh;overflow:auto}.preview-media{min-height:250px;height:38vh}.preview-copy{padding:28px 24px 32px}}
+
+/* Accessibility and company capability strip */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:#173629;padding:12px 16px;font-weight:700}
+.skip-link:focus{top:12px}
+.capability-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 9vw;background:#e9f0e7;border-bottom:1px solid #dce6da}
+.capability-strip>div{display:flex;flex-direction:column;gap:7px}
+.capability-strip strong{font:800 16px Manrope;color:#1e6236;letter-spacing:.5px}
+.capability-strip span{font-size:10px;line-height:1.6;color:#64766a}
+.capability-strip>p{grid-column:1/-1;margin:0;padding-top:12px;border-top:1px solid #d1ddcf;font-size:9px;line-height:1.6;color:#829084}
+@media(max-width:760px){.capability-strip{grid-template-columns:repeat(2,1fr);padding:25px 6vw;gap:18px}}
+@media(max-width:420px){.capability-strip{grid-template-columns:1fr 1fr;gap:14px}.capability-strip strong{font-size:13px}.capability-strip span{font-size:9px}}
