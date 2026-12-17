@@ -36,3 +36,9 @@ const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector("
 toggle.addEventListener("click",()=>{const v=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(v));});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();
+// Duplicate each brand sequence so the two ribbons loop without a visible gap.
+document.querySelectorAll(".brand-track").forEach(track=>{
+  if(track.dataset.loopReady==="true")return;
+  Array.from(track.children).forEach(node=>track.appendChild(node.cloneNode(true)));
+  track.dataset.loopReady="true";
+});
