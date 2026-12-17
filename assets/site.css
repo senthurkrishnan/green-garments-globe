@@ -50,3 +50,18 @@
 @media(max-width:1100px){.site-header{padding:0 3vw}.nav{gap:9px;font-size:9px}.brand img{width:140px}.tool-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.site-header{padding:0 5vw}.nav{gap:18px;font-size:12px}.benefit-grid,.case-layout,.tech-layout,.design{grid-template-columns:1fr;gap:25px}.tool-grid{grid-template-columns:1fr 1fr}.design-image{height:320px}.buyer-access{align-items:flex-start;flex-direction:column}.resource-row>div{grid-template-columns:35px 1fr}.resource-row small{grid-column:2}}
 @media(max-width:650px){.tool-grid{grid-template-columns:1fr}.tool-grid article{min-height:195px}.tool-grid h3{margin:20px 0 8px}.benefit-grid article{min-height:165px}.benefit-grid h3{margin:20px 0 10px}.case-layout h2,.tech-layout h2,.design h2,.buyer-access h2{font-size:38px}}
+
+/* Product sample cards and accessible detail preview */
+.product-open{display:block;width:100%;padding:0;text-align:left;border:0;background:transparent;color:inherit;cursor:pointer}
+.product-open:focus-visible{outline:2px solid #29994a;outline-offset:4px}
+.product-style-code{display:block;padding:0 1px 12px;font-size:8px;letter-spacing:1.1px;color:#829184}
+.product-preview{width:min(900px,calc(100% - 32px));max-width:900px;padding:0;border:0;background:#fbfcf8;color:#173629;box-shadow:0 24px 90px #0c241b55}
+.product-preview::backdrop{background:#0b2119c9;backdrop-filter:blur(4px)}
+.product-preview[open]{display:grid;grid-template-columns:1.05fr .95fr}
+.preview-media{min-height:440px;background:#e8eee5}
+.preview-media img{display:block;width:100%;height:100%;max-height:620px;object-fit:contain}
+.preview-copy{padding:58px 42px;align-self:center}
+.preview-copy h2{font:700 clamp(26px,4vw,40px)/1.1 Manrope;margin:14px 0}
+.preview-copy>p:not(.section-kicker){font-size:12px;line-height:1.8;color:#718075}
+.preview-close{position:absolute;right:14px;top:10px;width:38px;height:38px;border:0;border-radius:50%;background:#eef2eb;color:#173629;font-size:25px;cursor:pointer;z-index:2}
+@media(max-width:650px){.product-preview[open]{grid-template-columns:1fr;max-height:90vh;overflow:auto}.preview-media{min-height:250px;height:38vh}.preview-copy{padding:28px 24px 32px}}
