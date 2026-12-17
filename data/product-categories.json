@@ -1,0 +1,137 @@
+{
+  "catalogue_title": "GGG Product & Sourcing Catalogue",
+  "departments": [
+    {
+      "name": "Men",
+      "slug": "men",
+      "subcategories": [
+        "T-Shirts & Polos",
+        "Shirts",
+        "Sweatshirts & Hoodies",
+        "Hoodies & Sweatshirts",
+        "Jeans & Denim",
+        "Trousers & Chinos",
+        "Shorts",
+        "Jackets & Outerwear",
+        "Activewear",
+        "Innerwear & Loungewear"
+      ]
+    },
+    {
+      "name": "Women",
+      "slug": "women",
+      "subcategories": [
+        "Tops & T-Shirts",
+        "Blouses & Shirts",
+        "Dresses",
+        "Skirts",
+        "Leggings",
+        "Jeans & Denim",
+        "Trousers",
+        "Sweatshirts & Hoodies",
+        "Jackets & Outerwear",
+        "Activewear",
+        "Sleepwear & Loungewear"
+      ]
+    },
+    {
+      "name": "Kids",
+      "slug": "kids",
+      "subcategories": [
+        "Boys' Clothing",
+        "Girls' Clothing",
+        "T-Shirts & Tops",
+        "Shirts",
+        "Dresses",
+        "Bottomwear",
+        "Denim",
+        "Nightwear",
+        "Sweatshirts & Hoodies",
+        "School & Everyday Wear"
+      ]
+    },
+    {
+      "name": "Infants & Babywear",
+      "slug": "infants-babywear",
+      "subcategories": [
+        "Baby Bodysuits & Onesies",
+        "Rompers",
+        "Sleepwear",
+        "Tops & Bottoms Sets",
+        "Dresses",
+        "Blankets & Wraps",
+        "Baby Essentials"
+      ]
+    },
+    {
+      "name": "Denim & Woven",
+      "slug": "denim-woven",
+      "subcategories": [
+        "Denim Jeans",
+        "Denim Jackets",
+        "Denim Shirts",
+        "Denim Shorts & Skirts",
+        "Woven Shirts",
+        "Woven Trousers",
+        "Woven Dresses & Tops",
+        "Cargo & Utility Wear",
+        "Workwear",
+        "Uniforms"
+      ]
+    },
+    {
+      "name": "Home Textiles",
+      "slug": "home-textiles",
+      "subcategories": [
+        "Bed Sheets & Bedding Sets",
+        "Pillowcases & Cushion Covers",
+        "Duvet Covers",
+        "Comforters & Quilts",
+        "Blankets & Throws",
+        "Curtains & Drapes",
+        "Towels & Bath Linen",
+        "Kitchen & Table Linen",
+        " rugs & Floor Coverings",
+        "Home Textile Sets"
+      ]
+    },
+    {
+      "name": "Fabric & Materials",
+      "slug": "fabric-materials",
+      "subcategories": [
+        "Knitted Fabrics",
+        "Woven Fabrics",
+        "Denim Fabrics",
+        "Jersey & Interlock",
+        "Fleece & French Terry",
+        "Rib & Specialty Knits",
+        "Printed & Dyed Fabrics",
+        "Organic & Recycled Fabrics"
+      ]
+    },
+    {
+      "name": "Sports & Performance",
+      "slug": "sports-performance",
+      "subcategories": [
+        "Sportswear",
+        "Gym & Training Wear",
+        "Yoga & Studio Wear",
+        "Running & Outdoor Wear",
+        "Performance T-Shirts",
+        "Teamwear"
+      ]
+    },
+    {
+      "name": "Workwear & Uniforms",
+      "slug": "workwear-uniforms",
+      "subcategories": [
+        "Corporate Uniforms",
+        "Industrial Workwear",
+        "Hospitality Uniforms",
+        "Healthcare Apparel",
+        "School Uniforms",
+        "Custom Branded Apparel"
+      ]
+    }
+  ]
+}
