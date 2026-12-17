@@ -20,3 +20,20 @@
 .catalogue-empty a{font-weight:700;color:#238a43}
 @media(max-width:900px){.department-grid{grid-template-columns:repeat(2,1fr)}.catalogue-toolbar{align-items:flex-start;flex-direction:column}.catalogue-toolbar .filter-row{justify-content:flex-start}}
 @media(max-width:600px){.catalogue-tools{align-items:stretch;flex-direction:column;gap:8px}.catalogue-count{padding:0}.department-grid{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:34px}.department-card{min-height:170px;padding:15px}.department-card strong{font-size:16px}.department-subcats{font-size:9px}.catalogue-toolbar h3{font-size:17px}}
+
+/* Homepage global brand-reference ribbons */
+.brand-ribbon{background:#fbfcf8;padding:25px 0 22px;overflow:hidden;border-bottom:1px solid #e6ebe3}
+.brand-ribbon-heading{display:flex;align-items:center;justify-content:space-between;padding:0 9vw 18px;gap:20px}
+.brand-ribbon-heading span{font-size:9px;letter-spacing:2px;font-weight:800;color:#2d7442}
+.brand-ribbon-heading p{margin:0;font-size:10px;color:#78867a}
+.brand-marquee{overflow:hidden;white-space:nowrap;padding:12px 0;border-top:1px solid #edf0e9;border-bottom:1px solid #edf0e9}
+.brand-track{display:flex;align-items:center;gap:29px;width:max-content;animation:ggg-marquee 72s linear infinite}
+.brand-track span{font:800 17px Manrope,sans-serif;letter-spacing:.3px;color:#244b34}
+.brand-track i{font-style:normal;color:#86a88b;font-size:12px}
+.brand-marquee-reverse .brand-track{animation-name:ggg-marquee-reverse;animation-duration:82s}
+.brand-marquee:hover .brand-track{animation-play-state:paused}
+.brand-ribbon-note{padding:12px 9vw 0;margin:0;font-size:9px;color:#8a958b}
+@keyframes ggg-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ggg-marquee-reverse{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.brand-track{animation:none;flex-wrap:wrap;white-space:normal;width:auto;justify-content:center}.brand-marquee{white-space:normal}.brand-track span{font-size:13px}.brand-ribbon-heading{align-items:flex-start;flex-direction:column;gap:6px}}
+@media(max-width:650px){.brand-ribbon{padding:20px 0 16px}.brand-ribbon-heading{padding:0 7vw 14px}.brand-track{gap:20px}.brand-track span{font-size:14px}.brand-ribbon-note{padding:10px 7vw 0;line-height:1.5}}
