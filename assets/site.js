@@ -15,6 +15,9 @@ function renderDepartments(){
   departmentGrid.querySelectorAll("[data-department]").forEach(b=>b.addEventListener("click",()=>{
     const chosen=b.dataset.department;
     if(["Men","Women","Kids","Infants"].includes(chosen)){setFilter(chosen);document.getElementById("product-heading").textContent=chosen+" product samples";document.getElementById("product-grid").scrollIntoView({behavior:"smooth",block:"start"});}
+    else if(chosen==="Knitted Garments"){
+      document.getElementById("knit-costing")?.scrollIntoView({behavior:"smooth",block:"start"});
+    }
     else {
       const department=b.querySelector("strong").textContent;
       const select=document.querySelector('#ggg-enquiry-form select[name="department"]');
