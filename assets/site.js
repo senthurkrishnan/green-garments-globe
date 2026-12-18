@@ -56,3 +56,19 @@ const preview=document.getElementById("product-preview");
 if(preview){preview.querySelector(".preview-close").addEventListener("click",()=>preview.close());preview.addEventListener("click",e=>{if(e.target===preview)preview.close();});preview.addEventListener("close",()=>{document.getElementById("preview-image").removeAttribute("src");});}
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 document.querySelectorAll(".brand-track").forEach(track=>{if(track.dataset.loopReady==="true")return;Array.from(track.children).forEach(node=>track.appendChild(node.cloneNode(true)));track.dataset.loopReady="true";});
+
+// Keep the product catalogue out of the initial homepage view until a visitor opens Catalogue.
+const catalogueSection=document.getElementById("collections");
+const catalogueLinks=document.querySelectorAll('a[href="#collections"], [data-open-catalogue]');
+if(catalogueSection){
+  catalogueLinks.forEach(link=>link.addEventListener("click",event=>{
+    event.preventDefault();
+    catalogueSection.hidden=false;
+    history.replaceState(null,"","#collections");
+    catalogueSection.scrollIntoView({behavior:"smooth",block:"start"});
+  }));
+  if(location.hash==="#collections"){
+    catalogueSection.hidden=false;
+    requestAnimationFrame(()=>catalogueSection.scrollIntoView({block:"start"}));
+  }
+}
