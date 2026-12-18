@@ -6,9 +6,9 @@
       "slug": "men",
       "subcategories": [
         "T-Shirts & Polos",
-        "Shirts",
+        "Knitted Shirts",
+        "Woven Shirts",
         "Sweatshirts & Hoodies",
-        "Hoodies & Sweatshirts",
         "Jeans & Denim",
         "Trousers & Chinos",
         "Shorts",
@@ -22,14 +22,14 @@
       "slug": "women",
       "subcategories": [
         "Tops & T-Shirts",
-        "Blouses & Shirts",
+        "Knitted Tops",
+        "Blouses & Woven Shirts",
         "Dresses",
         "Skirts",
         "Leggings",
         "Jeans & Denim",
         "Trousers",
         "Sweatshirts & Hoodies",
-        "Jackets & Outerwear",
         "Activewear",
         "Sleepwear & Loungewear"
       ]
@@ -56,6 +56,7 @@
       "subcategories": [
         "Baby Bodysuits & Onesies",
         "Rompers",
+        "Knitted Sets",
         "Sleepwear",
         "Tops & Bottoms Sets",
         "Dresses",
@@ -64,17 +65,28 @@
       ]
     },
     {
-      "name": "Denim & Woven",
-      "slug": "denim-woven",
+      "name": "Denim",
+      "slug": "denim",
       "subcategories": [
         "Denim Jeans",
         "Denim Jackets",
         "Denim Shirts",
         "Denim Shorts & Skirts",
+        "Denim Dresses",
+        "Denim Overalls",
+        "Denim Finishes & Washes"
+      ]
+    },
+    {
+      "name": "Woven",
+      "slug": "woven",
+      "subcategories": [
         "Woven Shirts",
         "Woven Trousers",
         "Woven Dresses & Tops",
         "Cargo & Utility Wear",
+        "Shorts & Skirts",
+        "Jackets & Outerwear",
         "Workwear",
         "Uniforms"
       ]
@@ -96,41 +108,30 @@
       ]
     },
     {
-      "name": "Fabric & Materials",
-      "slug": "fabric-materials",
-      "subcategories": [
-        "Knitted Fabrics",
-        "Woven Fabrics",
-        "Denim Fabrics",
-        "Jersey & Interlock",
-        "Fleece & French Terry",
-        "Rib & Specialty Knits",
-        "Printed & Dyed Fabrics",
-        "Organic & Recycled Fabrics"
-      ]
-    },
-    {
-      "name": "Sports & Performance",
-      "slug": "sports-performance",
+      "name": "Activewear",
+      "slug": "activewear",
       "subcategories": [
         "Sportswear",
         "Gym & Training Wear",
         "Yoga & Studio Wear",
         "Running & Outdoor Wear",
         "Performance T-Shirts",
+        "Leggings & Shorts",
         "Teamwear"
       ]
     },
     {
-      "name": "Workwear & Uniforms",
-      "slug": "workwear-uniforms",
+      "name": "Innerwear",
+      "slug": "innerwear",
       "subcategories": [
-        "Corporate Uniforms",
-        "Industrial Workwear",
-        "Hospitality Uniforms",
-        "Healthcare Apparel",
-        "School Uniforms",
-        "Custom Branded Apparel"
+        "Men's Innerwear",
+        "Women's Innerwear",
+        "Kids' Innerwear",
+        "Briefs & Boxers",
+        "Vests & Camisoles",
+        "Bras & Brief Sets",
+        "Thermal Wear",
+        "Sleepwear & Loungewear"
       ]
     }
   ]
