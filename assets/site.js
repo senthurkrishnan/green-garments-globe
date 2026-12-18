@@ -31,7 +31,7 @@ function openPreview(p){
   document.getElementById("preview-image").alt=title;
   document.getElementById("preview-title").textContent=title;
   document.getElementById("preview-code").textContent="Style reference: "+code+" · "+p.category;
-  document.getElementById("preview-enquiry").href="mailto:sentur@greengarmentsglobe.co.in?subject="+encodeURIComponent("Enquiry about GGG style "+code);
+  document.getElementById("preview-enquiry").href="#contact";document.getElementById("preview-enquiry").dataset.productName=title+" ("+code+")";
   if(typeof dialog.showModal==="function")dialog.showModal();
 }
 function renderProducts(){
