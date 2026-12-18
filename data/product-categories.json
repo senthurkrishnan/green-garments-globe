@@ -65,6 +65,27 @@
       ]
     },
     {
+      "name": "Knitted Garments",
+      "slug": "knitted-garments",
+      "subcategories": [
+        "Single Jersey T-Shirts",
+        "Polo Shirts",
+        "Rib Tops & Garments",
+        "Interlock Garments",
+        "Fleece Sweatshirts & Hoodies",
+        "Joggers & Track Pants",
+        "Leggings",
+        "Knitted Dresses & Tunics",
+        "Knitted Shorts",
+        "Nightwear & Loungewear",
+        "Thermal & Base Layers",
+        "Baby Knitted Sets",
+        "Knitted Sportswear",
+        "Printed & AOP Knitwear",
+        "Garment-Dyed & Washed Knitwear"
+      ]
+    },
+    {
       "name": "Denim",
       "slug": "denim",
       "subcategories": [
