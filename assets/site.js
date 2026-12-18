@@ -15,7 +15,17 @@ function renderDepartments(){
   departmentGrid.querySelectorAll("[data-department]").forEach(b=>b.addEventListener("click",()=>{
     const chosen=b.dataset.department;
     if(["Men","Women","Kids","Infants"].includes(chosen)){setFilter(chosen);document.getElementById("product-heading").textContent=chosen+" product samples";document.getElementById("product-grid").scrollIntoView({behavior:"smooth",block:"start"});}
-    else {document.getElementById("product-heading").textContent=b.querySelector("strong").textContent+" — sourcing & development";document.getElementById("product-grid").innerHTML='<div class="catalogue-empty"><strong>Category scope available on request</strong><p>This category is included in the GGG sourcing and development range. Sample listings are being prepared; contact GGG to discuss your requirement.</p><a href="#contact">Discuss this category ↗</a></div>';}
+    else {
+      const department=b.querySelector("strong").textContent;
+      const select=document.querySelector('#ggg-enquiry-form select[name="department"]');
+      const optionMap={"Denim":"Denim","Woven":"Woven","Home Textiles":"Home Textiles","Activewear":"Activewear","Innerwear":"Innerwear"};
+      if(select&&optionMap[department])select.value=optionMap[department];
+      const product=document.getElementById("enquiry-product-name");
+      if(product)product.value=department+" product enquiry";
+      const message=document.querySelector('#ggg-enquiry-form textarea[name="message"]');
+      if(message&&!message.value)message.value="Please contact me regarding your "+department+" product range and development capabilities.";
+      document.getElementById("contact").scrollIntoView({behavior:"smooth",block:"start"});
+    }
   }));
 }
 function setFilter(value){
