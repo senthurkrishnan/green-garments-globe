@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Secure buyer access for Green Garments Globe.">
+  <meta name="theme-color" content="#123d2c">
+  <title>Buyer Access | Green Garments Globe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#eef2eb;color:#173629;font-family:"DM Sans",sans-serif;min-height:100vh}
+    .top{padding:22px 7vw}.top a{font:800 16px Manrope;color:#173629;text-decoration:none;letter-spacing:.04em}
+    main{min-height:calc(100vh - 80px);display:grid;place-items:center;padding:30px 18px 70px}
+    .panel{width:min(100%,520px);background:#fbfcf8;border:1px solid #dce6da;padding:clamp(26px,5vw,48px);box-shadow:0 20px 60px #1736290d}
+    .kicker{font-size:10px;letter-spacing:2px;color:#478052;font-weight:700}.panel h1{font:800 clamp(30px,5vw,42px)/1.1 Manrope;letter-spacing:-1.5px;margin:14px 0}
+    .intro{font-size:13px;line-height:1.8;color:#6c7b70;margin-bottom:25px}
+    .tabs{display:flex;border-bottom:1px solid #dce6da;margin-bottom:24px;gap:24px}
+    .tabs button{border:0;background:none;padding:12px 0;color:#778579;font:700 12px "DM Sans";cursor:pointer;border-bottom:2px solid transparent}
+    .tabs button[aria-selected=true]{color:#1d6938;border-color:#29994a}
+    .field{display:block;margin:14px 0}.field span{display:block;font-size:11px;font-weight:700;margin-bottom:7px;color:#405c48}
+    .field input{width:100%;padding:13px 14px;border:1px solid #cfdacf;background:#fff;font:14px "DM Sans";color:#173629;border-radius:2px}
+    .field input:focus{outline:2px solid #8bc69a;outline-offset:1px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+    .primary{width:100%;border:0;background:#1d6938;color:white;padding:15px;font:700 12px "DM Sans";letter-spacing:.5px;cursor:pointer;margin-top:12px}
+    .primary:disabled{opacity:.55;cursor:wait}.message{display:none;margin-top:18px;padding:13px 14px;font-size:12px;line-height:1.7;background:#edf4eb;color:#285b36;border-left:3px solid #47965a}
+    .message.error{background:#fbefec;color:#8b3327;border-color:#c76a5d}.message.show{display:block}
+    .helper{font-size:11px;line-height:1.7;color:#7a887d;margin-top:20px}.helper a,.back{color:#287642}
+    .back{display:inline-block;margin-top:22px;font-size:12px;font-weight:700;text-decoration:none}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.panel{padding:26px 22px}}
+  </style>
+</head>
+<body>
+  <header class="top"><a href="../">GREEN GARMENTS GLOBE</a></header>
+  <main>
+    <section class="panel" aria-labelledby="title">
+      <div class="kicker">GGG BUYER WORKSPACE</div>
+      <h1 id="title">Welcome back.</h1>
+      <p class="intro">Sign in to access your GGG buyer workspace, or create an account to begin working with our team.</p>
+      <div class="tabs" role="tablist" aria-label="Account access">
+        <button id="login-tab" type="button" role="tab" aria-selected="true">SIGN IN</button>
+        <button id="signup-tab" type="button" role="tab" aria-selected="false">CREATE ACCOUNT</button>
+      </div>
+      <form id="auth-form">
+        <div id="signup-fields" hidden>
+          <div class="grid">
+            <label class="field"><span>Contact name *</span><input name="contact_name" autocomplete="name" maxlength="120"></label>
+            <label class="field"><span>Company name</span><input name="company_name" autocomplete="organization" maxlength="160"></label>
+          </div>
+          <label class="field"><span>Country</span><input name="country" autocomplete="country-name" maxlength="100"></label>
+        </div>
+        <label class="field"><span>Business email *</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+        <label class="field"><span>Password *</span><input name="password" type="password" autocomplete="current-password" required minlength="8"></label>
+        <button class="primary" id="submit-button" type="submit">SIGN IN SECURELY</button>
+      </form>
+      <div id="feedback" class="message" role="status" aria-live="polite"></div>
+      <p class="helper">Use a business email address. Email confirmation may be required before your account becomes active. Never share your password with anyone.</p>
+      <a class="back" href="../">← Back to GGG website</a>
+    </section>
+  </main>
+  <script type="module" src="./portal.js"></script>
+</body>
+</html>
