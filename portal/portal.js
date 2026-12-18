@@ -82,7 +82,7 @@ form.addEventListener("submit", async (event) => {
       const { data: adminResult, error: adminError } = await supabase.rpc("is_ggg_admin");
       if (adminError) throw adminError;
       if (adminResult === true) {
-        window.location.href = "../admin/";
+        window.location.href = "../admin-workspace/";
       } else {
         await ensureBuyerProfile(data.user, {});
         showMessage("Sign-in successful. Your account is verified. The protected buyer workspace is the next module being prepared.");
