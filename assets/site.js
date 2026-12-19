@@ -6,9 +6,9 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const legacyMap={"Infants & Babywear":"Infants","Men":"Men","Women":"Women","Kids":"Kids"};
 const genericName=p=>{
   const name=String(p.name||"").trim();
-  if(name && !/^(DSC|IMG|PXL|PHOTO|WHATSAPP|CAM|FB_IMG)[-_ ]?\\d+/i.test(name))return name;
+  if(name && !/^(DSC|IMG|PXL|PHOTO|WHATSAPP|CAM|FB_IMG)[-_ ]?\d+/i.test(name))return name;
   const labels={Men:"Men's apparel",Women:"Women's apparel",Kids:"Kids' apparel",Infants:"Babywear"};
-  const seq=String(p.id||"").match(/-(\\d+)$/);
+  const seq=String(p.id||"").match(/-(\d+)$/);
   return (labels[p.category]||"Apparel")+" sample"+(seq?" "+seq[1]:"");
 };
 function renderDepartments(){
