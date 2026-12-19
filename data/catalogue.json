@@ -1239,6 +1239,38 @@
       "image": "https://images.unsplash.com/photo-1790009335952-e823b60a2d88?auto=format&fit=crop&w=1200&q=85",
       "description": "Online editorial reference for babywear. Illustrative image only; not a confirmed GGG production style.",
       "featured": true
+    },
+    {
+      "id": "denim-editorial-01",
+      "name": "Denim jeans and washes",
+      "category": "Denim",
+      "image": "https://images.unsplash.com/photo-1576995853380-18ccf5c2acce?auto=format&fit=crop&w=1200&q=85",
+      "description": "Unsplash editorial reference for denim fabric, washes and garment styling. Illustrative only; not a confirmed GGG production style.",
+      "featured": true
+    },
+    {
+      "id": "woven-editorial-01",
+      "name": "Woven linen shirt",
+      "category": "Woven",
+      "image": "https://images.unsplash.com/photo-1693443688057-85f57b872a3c?auto=format&fit=crop&w=1200&q=85",
+      "description": "Unsplash editorial reference for woven shirt construction and fabric texture. Illustrative only; not a confirmed GGG production style.",
+      "featured": true
+    },
+    {
+      "id": "home-textile-editorial-01",
+      "name": "Home textile bedding",
+      "category": "Home Textiles",
+      "image": "https://images.unsplash.com/photo-1702501543049-4cb666eeda15?auto=format&fit=crop&w=1200&q=85",
+      "description": "Unsplash editorial reference for bed linen and home textile colour direction. Illustrative only; not a confirmed GGG production style.",
+      "featured": true
+    },
+    {
+      "id": "activewear-editorial-01",
+      "name": "Performance activewear",
+      "category": "Activewear",
+      "image": "https://images.unsplash.com/photo-1560362614-89027598847b?auto=format&fit=crop&w=1200&q=85",
+      "description": "Unsplash editorial reference for activewear styling. Illustrative only; not a confirmed GGG production style.",
+      "featured": true
     }
   ]
 }
