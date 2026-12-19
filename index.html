@@ -56,4 +56,76 @@
 <div class="knit-results" aria-live="polite"><div><span>Estimated cost / pc</span><strong id="kc-cost">₹0.00</strong></div><div><span>Estimated FOB / pc</span><strong id="kc-usd">$0.00</strong></div><div><span>Estimated order value</span><strong id="kc-order">₹0.00</strong></div><div><span>Estimated order profit / loss</span><strong id="kc-margin">₹0.00</strong></div></div>
 <p class="knit-disclaimer">This is a buyer-side estimate, not a confirmed quotation. Enter actual consumption, yarn/process rates and commercial assumptions from the approved style. Overheads and profit are combined into one quantity-based rate: 30% below 1,000 pieces, 20% from 1,000 to 5,000 pieces, and 15% above 5,000 pieces. Fabric wastage and process loss are not shown as separate buyer inputs. Final costing must be reviewed by GGG.</p>
 <button class="button button-green" type="button" id="kc-enquire">Send this knit costing enquiry ↗</button>
-</section>\n<section class="contact" id="contact"><div class="contact-inner"><div class="section-kicker">05 / LET'S CONNECT</div><h2>Have a product<br>in <em>mind?</em></h2><p>Share your requirement with Green Garments Globe. Our team will review your enquiry and follow up using the contact details you provide.</p><form class="enquiry-form" id="ggg-enquiry-form"><div class="enquiry-fields"><label>Contact name *<input name="contact_name" autocomplete="name" required maxlength="120"></label><label>Company name<input name="company_name" autocomplete="organization" maxlength="180"></label><label>Email address *<input name="email" type="email" autocomplete="email" required maxlength="254"></label><label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>Product department *<select name="department" required><option value="">Select a department</option><option>Knitted Garments</option><option>Denim</option><option>Woven</option><option>Home Textiles</option><option>Activewear</option><option>Innerwear</option><option>Fabric & Materials</option><option>Sports & Performance</option><option>Workwear & Uniforms</option><option>Other</option></select></label><label>Product / style reference<input name="product_name" id="enquiry-product-name" maxlength="180" placeholder="e.g. T-shirt, denim shirt, style reference"></label><label>Estimated quantity<input name="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="Pieces"></label><label>Required delivery date<input name="delivery_date" type="date"></label><label class="enquiry-message">Requirement details<textarea name="message" rows="5" maxlength="5000" placeholder="Tell us about product specifications, fabric, target price or other requirements."></textarea></label></div><button class="button button-green" id="enquiry-submit" type="submit">Submit product enquiry ↗</button><p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p><small class="enquiry-privacy">Your details will be used by Green Garments Globe to respond to this enquiry.</small></form><div class="contact-actions"><a class="button button-green" href="mailto:sentur@greengarmentsglobe.co.in">Email our team ↗</a><a class="button button-outline" href="https://wa.me/918870014134" target="_blank" rel="noopener">WhatsApp ↗</a></div><div class="contact-details"><div><small>EMAIL</small><a href="mailto:sentur@greengarmentsglobe.co.in">sentur@greengarmentsglobe.co.in</a></div><div><small>WHATSAPP</small><a href="https://wa.me/918870014134">+91 88700 14134</a></div><div><small>LOCATION</small><span>Tiruppur, Tamil Nadu, India</span></div></div></div></section></main><dialog class="product-preview" id="product-preview" aria-labelledby="preview-title"><button class="preview-close" type="button" aria-label="Close product preview">×</button><div class="preview-media"><img id="preview-image" alt=""></div><div class="preview-copy"><p class="section-kicker">GGG PRODUCT PORTFOLIO</p><h2 id="preview-title">Apparel sample</h2><p id="preview-code"></p><p id="preview-description">A sample from the supplied GGG portfolio. Product specifications are confirmed individually during enquiry and development.</p><a class="button button-green" id="preview-enquiry" href="#contact">Enquire about this style ↗</a></div></dialog><footer><b>GREEN GARMENTS GLOBE</b><span>Apparel sourcing · Product development · Manufacturing coordination</span><span>© <span id="year"></span> Green Garments Globe</span></footer><script src="assets/site.js"></script><script src="assets/knit-costing.js"></script><script type="module" src="assets/enquiry.js"></script></body></html>
+</section>\n<section class="section-wrap knit-calculator" id="woven-costing" data-simple-costing="woven" data-department="Woven">
+<div class="section-kicker">GGG WOVEN COSTING</div>
+<div class="section-heading"><div><h2>Woven garment <em>cost estimator.</em></h2></div><p>Estimate woven apparel costs from fabric consumption, material rates, processing, making and finishing inputs.</p></div>
+<div class="knit-form-grid">
+<label>Style / product<input data-field="style" placeholder="e.g. Woven shirt"></label>
+<label>Order quantity (pcs)<input data-field="quantity" type="number" min="1" value="1000"></label>
+<label>Exchange rate (INR per USD)<input data-field="fx" type="number" min="0" step="0.01" value="83"></label>
+<label>Target FOB (USD / pc)<input data-field="target" type="number" min="0" step="0.01" value="0"></label>
+</div>
+<div class="knit-cost-columns">
+<fieldset><legend>Fabric / material — per piece</legend>
+<label>Main fabric consumption (kg / pc)<input data-field="consumption" type="number" min="0" step="0.001" value="0"></label>
+<label>Main fabric rate (INR / kg)<input data-field="rate" type="number" min="0" step="0.01" value="0"></label>
+<label>Additional material consumption (kg / pc)<input data-field="extra-consumption" type="number" min="0" step="0.001" value="0"></label>
+<label>Additional material rate (INR / kg)<input data-field="extra-rate" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Processing & value addition — INR / pc</legend>
+<label>Dyeing / processing<input data-field="processing" type="number" min="0" step="0.01" value="0"></label>
+<label>Printing / embroidery / special work<input data-field="value-add" type="number" min="0" step="0.01" value="0"></label>
+<label>Trims / accessories<input data-field="trims" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Making & finishing — INR / pc</legend>
+<label>Cutting, stitching & making (CMT)<input data-field="making" type="number" min="0" step="0.01" value="0"></label>
+<label>Finishing & packing<input data-field="finishing" type="number" min="0" step="0.01" value="0"></label>
+<label>Logistics / other charges<input data-field="logistics" type="number" min="0" step="0.01" value="0"></label>
+<label>Shipment cost (INR / pc)<input data-field="shipment" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Commercial calculation</legend>
+<label>Combined overhead + profit<strong data-field="rate-display">30%</strong><small data-field="rate-note">Automatically selected by order quantity</small></label>
+<p class="knit-disclaimer">The combined rate is applied once to the overall manufacturing cost.</p>
+</fieldset>
+</div>
+<div class="knit-results" aria-live="polite"><div><span>Estimated cost / pc</span><strong data-result="cost">₹0.00</strong></div><div><span>Estimated FOB / pc</span><strong data-result="fob">$0.00</strong></div><div><span>Estimated order value</span><strong data-result="order">₹0.00</strong></div><div><span>Estimated order profit / loss</span><strong data-result="margin">₹0.00</strong></div></div>
+<p class="knit-disclaimer">Indicative buyer-side estimate only, not a confirmed quotation. Enter the actual material consumption and supplier rates for the selected style. No fabric-width, wastage or process-loss fields are displayed. GGG will review specifications before confirming a quotation.</p>
+<button class="button button-green" type="button" data-action="enquire">Send woven costing enquiry ↗</button>
+</section>
+<section class="section-wrap knit-calculator" id="home-textile-costing" data-simple-costing="home-textile" data-department="Home Textiles">
+<div class="section-kicker">GGG HOME TEXTILES COSTING</div>
+<div class="section-heading"><div><h2>Home textile <em>cost estimator.</em></h2></div><p>Estimate home textile costs using material consumption, fabric rates, processing, stitching, finishing and packing inputs.</p></div>
+<div class="knit-form-grid">
+<label>Style / product<input data-field="style" placeholder="e.g. Bed sheet set"></label>
+<label>Order quantity (pcs)<input data-field="quantity" type="number" min="1" value="1000"></label>
+<label>Exchange rate (INR per USD)<input data-field="fx" type="number" min="0" step="0.01" value="83"></label>
+<label>Target FOB (USD / pc)<input data-field="target" type="number" min="0" step="0.01" value="0"></label>
+</div>
+<div class="knit-cost-columns">
+<fieldset><legend>Fabric / material — per piece</legend>
+<label>Main fabric consumption (kg / pc)<input data-field="consumption" type="number" min="0" step="0.001" value="0"></label>
+<label>Main fabric rate (INR / kg)<input data-field="rate" type="number" min="0" step="0.01" value="0"></label>
+<label>Additional material consumption (kg / pc)<input data-field="extra-consumption" type="number" min="0" step="0.001" value="0"></label>
+<label>Additional material rate (INR / kg)<input data-field="extra-rate" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Processing & value addition — INR / pc</legend>
+<label>Dyeing / processing<input data-field="processing" type="number" min="0" step="0.01" value="0"></label>
+<label>Printing / embroidery / special work<input data-field="value-add" type="number" min="0" step="0.01" value="0"></label>
+<label>Trims / accessories<input data-field="trims" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Making & finishing — INR / pc</legend>
+<label>Stitching & making<input data-field="making" type="number" min="0" step="0.01" value="0"></label>
+<label>Finishing & packing<input data-field="finishing" type="number" min="0" step="0.01" value="0"></label>
+<label>Logistics / other charges<input data-field="logistics" type="number" min="0" step="0.01" value="0"></label>
+<label>Shipment cost (INR / pc)<input data-field="shipment" type="number" min="0" step="0.01" value="0"></label>
+</fieldset>
+<fieldset><legend>Commercial calculation</legend>
+<label>Combined overhead + profit<strong data-field="rate-display">30%</strong><small data-field="rate-note">Automatically selected by order quantity</small></label>
+<p class="knit-disclaimer">The combined rate is applied once to the overall manufacturing cost.</p>
+</fieldset>
+</div>
+<div class="knit-results" aria-live="polite"><div><span>Estimated cost / pc</span><strong data-result="cost">₹0.00</strong></div><div><span>Estimated FOB / pc</span><strong data-result="fob">$0.00</strong></div><div><span>Estimated order value</span><strong data-result="order">₹0.00</strong></div><div><span>Estimated order profit / loss</span><strong data-result="margin">₹0.00</strong></div></div>
+<p class="knit-disclaimer">Indicative buyer-side estimate only, not a confirmed quotation. Enter the actual material consumption and supplier rates for the selected style. No fabric-width, wastage or process-loss fields are displayed. GGG will review specifications before confirming a quotation.</p>
+<button class="button button-green" type="button" data-action="enquire">Send home textiles costing enquiry ↗</button>
+</section>
+<section class="contact" id="contact"><div class="contact-inner"><div class="section-kicker">05 / LET'S CONNECT</div><h2>Have a product<br>in <em>mind?</em></h2><p>Share your requirement with Green Garments Globe. Our team will review your enquiry and follow up using the contact details you provide.</p><form class="enquiry-form" id="ggg-enquiry-form"><div class="enquiry-fields"><label>Contact name *<input name="contact_name" autocomplete="name" required maxlength="120"></label><label>Company name<input name="company_name" autocomplete="organization" maxlength="180"></label><label>Email address *<input name="email" type="email" autocomplete="email" required maxlength="254"></label><label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>Product department *<select name="department" required><option value="">Select a department</option><option>Knitted Garments</option><option>Denim</option><option>Woven</option><option>Home Textiles</option><option>Activewear</option><option>Innerwear</option><option>Fabric & Materials</option><option>Sports & Performance</option><option>Workwear & Uniforms</option><option>Other</option></select></label><label>Product / style reference<input name="product_name" id="enquiry-product-name" maxlength="180" placeholder="e.g. T-shirt, denim shirt, style reference"></label><label>Estimated quantity<input name="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="Pieces"></label><label>Required delivery date<input name="delivery_date" type="date"></label><label class="enquiry-message">Requirement details<textarea name="message" rows="5" maxlength="5000" placeholder="Tell us about product specifications, fabric, target price or other requirements."></textarea></label></div><button class="button button-green" id="enquiry-submit" type="submit">Submit product enquiry ↗</button><p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p><small class="enquiry-privacy">Your details will be used by Green Garments Globe to respond to this enquiry.</small></form><div class="contact-actions"><a class="button button-green" href="mailto:sentur@greengarmentsglobe.co.in">Email our team ↗</a><a class="button button-outline" href="https://wa.me/918870014134" target="_blank" rel="noopener">WhatsApp ↗</a></div><div class="contact-details"><div><small>EMAIL</small><a href="mailto:sentur@greengarmentsglobe.co.in">sentur@greengarmentsglobe.co.in</a></div><div><small>WHATSAPP</small><a href="https://wa.me/918870014134">+91 88700 14134</a></div><div><small>LOCATION</small><span>Tiruppur, Tamil Nadu, India</span></div></div></div></section></main><dialog class="product-preview" id="product-preview" aria-labelledby="preview-title"><button class="preview-close" type="button" aria-label="Close product preview">×</button><div class="preview-media"><img id="preview-image" alt=""></div><div class="preview-copy"><p class="section-kicker">GGG PRODUCT PORTFOLIO</p><h2 id="preview-title">Apparel sample</h2><p id="preview-code"></p><p id="preview-description">A sample from the supplied GGG portfolio. Product specifications are confirmed individually during enquiry and development.</p><a class="button button-green" id="preview-enquiry" href="#contact">Enquire about this style ↗</a></div></dialog><footer><b>GREEN GARMENTS GLOBE</b><span>Apparel sourcing · Product development · Manufacturing coordination</span><span>© <span id="year"></span> Green Garments Globe</span></footer><script src="assets/site.js"></script><script src="assets/knit-costing.js"></script><script src="assets/other-costing.js"></script><script type="module" src="assets/enquiry.js"></script></body></html>
