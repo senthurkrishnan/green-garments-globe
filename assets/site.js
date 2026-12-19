@@ -43,11 +43,13 @@ function setFilter(value){
 function openPreview(p){
   const dialog=document.getElementById("product-preview");
   if(!dialog)return;
-  const title=genericName(p),code=String(p.id||"").toUpperCase();
+  const title=genericName(p),code=String(p.id||"").toUpperCase(),editorial=String(p.visualType||"")==="editorial-reference"||/^https?:/.test(String(p.image||""));
   document.getElementById("preview-image").src=p.image;
   document.getElementById("preview-image").alt=title;
   document.getElementById("preview-title").textContent=title;
-  document.getElementById("preview-code").textContent="Style reference: "+code+" · "+p.category;
+  document.getElementById("preview-code").textContent="Style reference: "+code+" · "+p.category+(editorial?" · Editorial reference":"");
+  const previewDescription=document.getElementById("preview-description");
+  if(previewDescription)previewDescription.textContent=editorial?"Illustrative editorial photograph for design direction only. This is not a confirmed GGG product or production sample; specifications and availability are confirmed individually during enquiry.":"A sample from the supplied GGG portfolio. Product specifications are confirmed individually during enquiry and development.";
   document.getElementById("preview-enquiry").href="#contact";document.getElementById("preview-enquiry").dataset.productName=title+" ("+code+")";
   if(typeof dialog.showModal==="function")dialog.showModal();
 }
@@ -55,7 +57,7 @@ function renderProducts(){
   if(!grid)return;
   let rows=filter==="All"?products:products.filter(p=>p.category===filter);
   if(searchTerm)rows=rows.filter(p=>(genericName(p)+" "+p.id+" "+p.category+" "+(p.description||"")).toLowerCase().includes(searchTerm));
-  grid.innerHTML=rows.map((p,i)=>`<article class="product-card"><button class="product-open" type="button" data-product-index="${products.indexOf(p)}" aria-label="View ${esc(genericName(p))}, style ${esc(p.id)}"><div class="product-image"><img loading="lazy" src="${esc(p.image)}" alt="${esc(genericName(p))}"></div><div class="product-meta"><h3>${esc(genericName(p))}</h3><span>${esc(p.category)}</span></div><small class="product-style-code">STYLE REF. ${esc(String(p.id||"").toUpperCase())}</small></button></article>`).join("")||'<div class="catalogue-empty"><strong>No matching samples found</strong><p>Try another search or contact GGG for this product category.</p><a href="#contact">Send an enquiry ↗</a></div>';
+  grid.innerHTML=rows.map((p,i)=>`<article class="product-card"><button class="product-open" type="button" data-product-index="${products.indexOf(p)}" aria-label="View ${esc(genericName(p))}, style ${esc(p.id)}"><div class="product-image"><img loading="lazy" src="${esc(p.image)}" alt="${esc(genericName(p))}"></div><div class="product-meta"><h3>${esc(genericName(p))}</h3><span>${esc(p.category)}</span>${String(p.visualType||"")==="editorial-reference"||/^https?:/.test(String(p.image||""))?'<small class="editorial-tag">EDITORIAL REFERENCE</small>':""}</div><small class="product-style-code">STYLE REF. ${esc(String(p.id||"").toUpperCase())}</small></button></article>`).join("")||'<div class="catalogue-empty"><strong>No matching samples found</strong><p>Try another search or contact GGG for this product category.</p><a href="#contact">Send an enquiry ↗</a></div>';
   grid.querySelectorAll("[data-product-index]").forEach(button=>button.addEventListener("click",()=>openPreview(products[Number(button.dataset.productIndex)])));
   const count=document.getElementById("catalogue-count");
   if(count)count.textContent=rows.length+" sample"+(rows.length===1?"":"s")+" shown";
