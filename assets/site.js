@@ -18,6 +18,9 @@ function renderDepartments(){
     else if(chosen==="Knitted Garments"){
       document.getElementById("knit-costing")?.scrollIntoView({behavior:"smooth",block:"start"});
     }
+    else if(chosen==="Woven"||chosen==="Home Textiles"){
+      document.getElementById(chosen==="Woven"?"woven-costing":"home-textile-costing")?.scrollIntoView({behavior:"smooth",block:"start"});
+    }
     else {
       const department=b.querySelector("strong").textContent;
       const select=document.querySelector('#ggg-enquiry-form select[name="department"]');
