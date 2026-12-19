@@ -1,4 +1,3 @@
-import { supabase } from "./supabase-client.js";
 const grid=document.getElementById("product-grid");
 const departmentGrid=document.getElementById("department-grid");
 let products=[],departments=[],filter="All",searchTerm="";
@@ -68,9 +67,12 @@ function renderProducts(){
 async function loadCatalogue(){
   let base=[];
   try{const response=await fetch("data/catalogue.json");if(!response.ok)throw Error("Catalogue unavailable");const d=await response.json();base=d.products||[];}catch(error){console.warn("Static catalogue unavailable",error);}
-  try{const {data,error}=await supabase.from("catalogue_products").select("id,name,category,image_url,description,featured").order("created_at",{ascending:false});if(error)throw error;const uploaded=(data||[]).map(p=>({id:"uploaded-"+p.id,name:p.name,category:p.category,image:p.image_url,description:p.description||"",featured:!!p.featured,uploaded:true}));products=[...uploaded,...base];}
-  catch(error){console.info("Using the static catalogue until the photo library is configured.",error);products=base;}
+  // Render the committed catalogue immediately; it must not depend on the Supabase CDN.
+  products=base;
   renderProducts();
+  // Load optional admin uploads separately so a Supabase/CDN issue cannot hide static photos.
+  try{const {supabase}=await import("./supabase-client.js");const {data,error}=await supabase.from("catalogue_products").select("id,name,category,image_url,description,featured").order("created_at",{ascending:false});if(error)throw error;const uploaded=(data||[]).map(p=>({id:"uploaded-"+p.id,name:p.name,category:p.category,image:p.image_url,description:p.description||"",featured:!!p.featured,uploaded:true}));products=[...uploaded,...base];renderProducts();}
+  catch(error){console.info("Using the static catalogue until the photo library is available.",error);}
 }
 loadCatalogue();
 fetch("data/product-categories.json").then(r=>{if(!r.ok)throw Error("Categories unavailable");return r.json();}).then(d=>{departments=d.departments||[];renderDepartments();}).catch(()=>{if(departmentGrid)departmentGrid.textContent="Product departments are being updated.";});
