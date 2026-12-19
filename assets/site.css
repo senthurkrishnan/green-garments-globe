@@ -171,3 +171,35 @@ footer{border-top:3px solid #29994a}
 .product-image{height:215px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Dedicated GGG Design Studio — visual concept board */
+.design-studio{background:#f2f4ed;overflow:hidden}
+.design-studio-intro{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+.design-studio-label{font-size:9px;letter-spacing:2.5px;font-weight:800;color:#76927a;margin:22px 0 15px}
+.design-studio h2{font:800 clamp(42px,5.4vw,70px)/1.02 Manrope,sans-serif;letter-spacing:-3px;margin:0;color:#173629}
+.design-studio h2 em{font-style:normal;color:#29994a}
+.design-studio-lead{font-size:14px;line-height:1.9;color:#68786c;max-width:470px;margin:24px 0}
+.design-board{position:relative;min-height:420px;padding:22px;background:#e2e9dd;border:1px solid #cbd8c8;box-shadow:18px 18px 0 #d3dfd0;transform:rotate(1deg)}
+.board-topline,.board-bottom{display:flex;justify-content:space-between;gap:12px;font-size:8px;letter-spacing:1.4px;font-weight:800;color:#59725e}
+.board-main{height:300px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:12px}
+.garment-sketch{height:270px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#315b3b}
+.garment-sketch svg{height:235px;width:100%;max-width:220px}
+.garment-sketch span{font-size:8px;letter-spacing:1.5px;color:#718674}
+.board-swatches{display:grid;grid-template-columns:repeat(2,52px);gap:9px;align-content:center;justify-content:center}
+.swatch{width:52px;height:52px;border-radius:50%;border:4px solid #f5f7f1;box-shadow:0 2px 8px #17362920}
+.swatch-olive{background:#64775a}.swatch-sand{background:#d6c4a2}.swatch-ink{background:#24352e}.swatch-stone{background:#b8b9aa}
+.board-swatches small{grid-column:1/-1;font-size:7px;letter-spacing:1.2px;color:#657a68;margin-top:8px}
+.board-bottom{border-top:1px solid #c5d3c2;padding-top:14px;font-size:7px}
+.board-stamp{position:absolute;right:17px;top:64px;padding:12px 14px;background:#b8dfb6;color:#204b30;font:800 10px/1.5 Manrope;letter-spacing:1.3px;transform:rotate(7deg);box-shadow:0 6px 18px #17362920}
+.design-service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:78px}
+.design-service-grid article{background:#fbfcf8;padding:24px 22px;min-height:205px;border:1px solid #e1e8de;transition:transform .25s,box-shadow .25s}
+.design-service-grid article:hover{transform:translateY(-5px);box-shadow:0 15px 35px #17362912}
+.design-service-grid article>span{font-size:8px;letter-spacing:1.5px;font-weight:800;color:#7a9a7e}
+.design-service-grid h3{font:700 17px Manrope;margin:30px 0 10px}
+.design-service-grid p{font-size:11px;line-height:1.8;color:#718075}
+.design-studio-footer{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:24px;padding:22px 24px;background:#173e2d;color:#f5f8f2}
+.design-studio-footer p{font-size:12px;line-height:1.8;color:#d0dfd2;margin:0;max-width:740px}
+.design-studio-footer strong{color:#fff}
+.design-studio-footer .text-link{border:0;background:transparent;color:#a6e0ac;cursor:pointer;font-weight:700;white-space:nowrap}
+@media(max-width:900px){.design-studio-intro{grid-template-columns:1fr;gap:40px}.design-board{max-width:620px;width:100%;margin:auto}.design-service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.design-studio{padding:75px 6vw}.design-studio h2{font-size:48px}.design-board{min-height:350px;padding:15px}.board-main{height:250px}.garment-sketch{height:230px}.garment-sketch svg{height:195px}.swatch{width:42px;height:42px}.board-swatches{grid-template-columns:repeat(2,42px)}.design-service-grid{grid-template-columns:1fr 1fr;margin-top:55px;gap:8px}.design-service-grid article{padding:17px 14px;min-height:210px}.design-service-grid h3{font-size:14px;margin:22px 0 8px}.design-studio-footer{align-items:flex-start;flex-direction:column;gap:12px;padding:20px}}
