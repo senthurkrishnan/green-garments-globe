@@ -28,12 +28,12 @@
     .helper{font-size:11px;line-height:1.7;color:#7a887d;margin-top:20px}.helper a,.back{color:#287642}
     .back{display:inline-block;margin-top:22px;font-size:12px;font-weight:700;text-decoration:none}
     @media(max-width:520px){.grid{grid-template-columns:1fr}.panel{padding:26px 22px}}
-  </style>
+  .workspace{width:min(100%,980px);background:#fbfcf8;border:1px solid #dce6da;padding:clamp(24px,4vw,40px)}.workspace[hidden]{display:none}.workspace-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}.workspace .field{margin:0}.workspace textarea,.workspace select{width:100%;padding:13px;border:1px solid #cfdacf;background:#fff;font:14px 'DM Sans';color:#173629}.workspace .wide{grid-column:1/-1}.workspace-success{margin-top:16px;padding:14px;background:#edf4eb;border-left:3px solid #47965a;font-size:12px;line-height:1.7}.workspace-success:empty{display:none}@media(max-width:650px){.workspace-grid{grid-template-columns:1fr}.workspace .wide{grid-column:auto}}</style>
 </head>
 <body>
   <header class="top"><a href="../">GREEN GARMENTS GLOBE</a></header>
   <main>
-    <section class="panel" aria-labelledby="title">
+    <section class="panel" id="auth-panel" aria-labelledby="title">
       <div class="kicker">GGG BUYER WORKSPACE</div>
       <h1 id="title">Welcome back.</h1>
       <p class="intro">Sign in to access your GGG buyer workspace, or create an account to begin working with our team.</p>
@@ -56,6 +56,27 @@
       <div id="feedback" class="message" role="status" aria-live="polite"></div>
       <p class="helper">Use a business email address. Email confirmation may be required before your account becomes active. Never share your password with anyone.</p>
       <a class="back" href="../">← Back to GGG website</a>
+    </section>
+    <section class="workspace" id="buyer-workspace" hidden aria-labelledby="workspace-title">
+      <div class="kicker">GGG BUYER WORKSPACE</div>
+      <h1 id="workspace-title">Your sourcing desk.</h1>
+      <p class="intro" id="buyer-welcome">Welcome to Green Garments Globe.</p>
+      <div class="workspace-grid">
+        <label class="field"><span>Contact name *</span><input id="buyer-contact" maxlength="120" required></label>
+        <label class="field"><span>Company name</span><input id="buyer-company" maxlength="160"></label>
+        <label class="field"><span>Business email</span><input id="buyer-email" type="email" readonly></label>
+        <label class="field"><span>Phone / WhatsApp</span><input id="buyer-phone" maxlength="40"></label>
+        <label class="field"><span>Product department *</span><select id="buyer-department" required><option value="">Select a department</option><option>Knitted Garments</option><option>Denim</option><option>Woven</option><option>Home Textiles</option><option>Activewear</option><option>Innerwear</option><option>Fabric & Materials</option><option>Sports & Performance</option><option>Workwear & Uniforms</option><option>Other</option></select></label>
+        <label class="field"><span>Product / style reference</span><input id="buyer-product" maxlength="180"></label>
+        <label class="field"><span>Estimated quantity</span><input id="buyer-quantity" type="number" min="1" step="1"></label>
+        <label class="field"><span>Required delivery date</span><input id="buyer-date" type="date"></label>
+        <label class="field wide"><span>Requirement details</span><textarea id="buyer-message" rows="4" maxlength="5000"></textarea></label>
+      </div>
+      <button class="primary" id="buyer-submit" type="button">SUBMIT PRODUCT ENQUIRY</button>
+      <div id="buyer-result" class="workspace-success" role="status" aria-live="polite"></div>
+      <p class="helper">Enquiries are sent to the GGG team and appear in the administrator workspace. Our team will confirm costing and next steps by email; live production tracking is not represented here.</p>
+      <p class="helper"><a href="../#knit-costing">Knitted costing</a> · <a href="../#woven-costing">Woven costing</a> · <a href="../#home-textile-costing">Home textile costing</a> · <a href="../">Return to GGG website</a></p>
+      <button class="secondary" id="buyer-sign-out" type="button">SIGN OUT</button>
     </section>
   </main>
   <script type="module" src="./portal.js"></script>
