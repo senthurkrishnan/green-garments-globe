@@ -54,10 +54,10 @@ $("photo-upload-form").addEventListener("submit",async event=>{
   if(files.some(f=>!["image/jpeg","image/png","image/webp"].includes(f.type)||f.size>10*1024*1024)){msg("Choose JPG, PNG or WebP photographs, each no larger than 10 MB.",true);return;}
   const button=$("upload-photos"),progress=$("upload-progress");button.disabled=true;progress.textContent="Preparing "+files.length+" photograph(s)…";
   const category=$("photo-category").value,baseName=$("photo-name").value.trim(),description=$("photo-description").value.trim();let done=0;
-  try{for(let i=0;i<files.length;i++){const file=files[i],ext=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg",safe=(file.name.replace(/\\.[^.]+$/,"").replace(/[^a-zA-Z0-9_-]+/g,"-").slice(0,55)||"style"),path=category.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+crypto.randomUUID()+"-"+safe+"."+ext;
+  try{for(let i=0;i<files.length;i++){const file=files[i],ext=file.type==="image/png"?"png":file.type==="image/webp"?"webp":"jpg",safe=(file.name.replace(/\.[^.]+$/,"").replace(/[^a-zA-Z0-9_-]+/g,"-").slice(0,55)||"style"),path=category.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+crypto.randomUUID()+"-"+safe+"."+ext;
     const upload=await supabase.storage.from("catalogue-photos").upload(path,file,{contentType:file.type,upsert:false,cacheControl:"31536000"});if(upload.error)throw upload.error;
     const url=supabase.storage.from("catalogue-photos").getPublicUrl(path).data.publicUrl;
-    const name=baseName?(files.length===1?baseName:baseName+" "+(i+1)):file.name.replace(/\\.[^.]+$/,"");
+    const name=baseName?(files.length===1?baseName:baseName+" "+(i+1)):file.name.replace(/\.[^.]+$/,"");
     const saved=await supabase.from("catalogue_products").insert({name,category,image_url:url,storage_path:path,description:description||null,featured:false});
     if(saved.error){await supabase.storage.from("catalogue-photos").remove([path]);throw saved.error;}done++;progress.textContent="Uploaded "+done+" of "+files.length+" photograph(s)…";
   }
