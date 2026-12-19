@@ -101,3 +101,13 @@ if(catalogueSection){
     requestAnimationFrame(()=>catalogueSection.scrollIntoView({block:"start"}));
   }
 }
+
+/* Design Studio enquiry hand-off */
+document.querySelectorAll(".design-studio-cta").forEach(button=>button.addEventListener("click",()=>{
+  const form=document.getElementById("ggg-enquiry-form");
+  const department=form?.querySelector('[name="department"]');
+  const message=form?.querySelector('[name="message"]');
+  if(department)department.value="Design & Product Development";
+  if(message&&!message.value)message.value="I would like GGG's support with design and product development. Please contact me to discuss my brief, references and required deliverables.";
+  document.getElementById("contact")?.scrollIntoView({behavior:"smooth",block:"start"});
+}));
