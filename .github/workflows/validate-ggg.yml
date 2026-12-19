@@ -1,0 +1,34 @@
+name: Validate GGG website
+
+on:
+  push:
+    branches:
+      - ggg-platform-redesign
+  pull_request:
+    branches:
+      - ggg-platform-redesign
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module --check < assets/site.js
+          node --input-type=module --check < assets/enquiry.js
+          node --input-type=module --check < assets/supabase-client.js
+          node --input-type=module --check < portal/portal.js
+          node --input-type=module --check < admin-workspace/admin.js
+          node --check assets/knit-costing.js
+          node --check assets/other-costing.js
+      - name: Validate catalogue data
+        run: |
+          node -e "const fs=require('fs'); for (const f of ['data/catalogue.json','data/product-categories.json']) JSON.parse(fs.readFileSync(f,'utf8')); console.log('Catalogue JSON is valid.')"
