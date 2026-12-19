@@ -1319,6 +1319,138 @@
       "image": "https://images.unsplash.com/photo-1706550632280-208bde7a1a6e?auto=format&fit=crop&w=1200&q=85",
       "description": "Unsplash editorial reference for coordinated activewear. Illustrative only; not a confirmed GGG production style.",
       "featured": true
+    },
+    {
+      "id": "men-editorial-03",
+      "name": "Textured knit polo",
+      "category": "Men",
+      "image": "https://images.unsplash.com/photo-1540222652835-67de780a427b?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Menswear · textured polo. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Ron McClenny",
+      "imageSource": "https://unsplash.com/photos/man-wearing-brown-polo-shirt-MHbuhKpY-J8",
+      "collection": "Menswear · textured polo"
+    },
+    {
+      "id": "men-editorial-04",
+      "name": "Layered casual streetwear",
+      "category": "Men",
+      "image": "https://images.unsplash.com/photo-1613053342567-924891457d16?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Menswear · layered casual. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Alvin for Good Faces",
+      "imageSource": "https://unsplash.com/photos/man-in-white-polo-shirt-and-blue-denim-jeans-holding-white-textile-_6Bk0nZf4lU",
+      "collection": "Menswear · layered casual"
+    },
+    {
+      "id": "women-editorial-03",
+      "name": "Evening and occasion dress",
+      "category": "Women",
+      "image": "https://images.unsplash.com/photo-1649172850684-4ccdd44127e6?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Womenswear · occasionwear. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Ashley Smith",
+      "imageSource": "https://unsplash.com/photos/a-woman-wearing-a-dress-M8KxfhQXEaQ",
+      "collection": "Womenswear · occasionwear"
+    },
+    {
+      "id": "women-editorial-04",
+      "name": "Minimal blouse styling",
+      "category": "Women",
+      "image": "https://images.unsplash.com/photo-1565544758282-1582ed828211?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Womenswear · blouse. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Мария Волк",
+      "imageSource": "https://unsplash.com/photos/woman-wearing-white-blouse-WPpTNJnhgWs",
+      "collection": "Womenswear · blouse"
+    },
+    {
+      "id": "kids-editorial-03",
+      "name": "Printed knitwear for kids",
+      "category": "Kids",
+      "image": "https://images.unsplash.com/photo-1792335386124-a0fb904216c0?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Kidswear · printed knit. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "ashok acharya",
+      "imageSource": "https://unsplash.com/photos/child-wearing-patterned-car-sweater-_h1SGTOnsTE",
+      "collection": "Kidswear · printed knit"
+    },
+    {
+      "id": "kids-editorial-04",
+      "name": "Kids casual overalls",
+      "category": "Kids",
+      "image": "https://images.unsplash.com/photo-1653687315958-0a949c222d23?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Kidswear · overalls. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Ana Curcan",
+      "imageSource": "https://unsplash.com/photos/a-small-child-wearing-a-hat-and-overalls-ORD78F7gA_g",
+      "collection": "Kidswear · overalls"
+    },
+    {
+      "id": "infants-editorial-03",
+      "name": "Baby romper essentials",
+      "category": "Infants",
+      "image": "https://images.unsplash.com/photo-1617331140180-e8262094733a?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Infantwear · romper. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Christian Bowen",
+      "imageSource": "https://unsplash.com/photos/smiling-baby-in-grey-romper-OJOE587CWuE",
+      "collection": "Infantwear · romper"
+    },
+    {
+      "id": "denim-editorial-04",
+      "name": "Denim jacket editorial",
+      "category": "Denim",
+      "image": "https://images.unsplash.com/photo-1753877439268-6263fc86fdf2?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Denim · jacket and jeans. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "Roshan Chakkeeri",
+      "imageSource": "https://unsplash.com/photos/woman-poses-in-denim-jacket-and-jeans-61A5CiJVTvE",
+      "collection": "Denim · jacket and jeans"
+    },
+    {
+      "id": "activewear-editorial-03",
+      "name": "Training and performance set",
+      "category": "Activewear",
+      "image": "https://images.unsplash.com/photo-1591504771094-a1ca4de142d7?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Activewear · training. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "LOGAN WEAVER",
+      "imageSource": "https://unsplash.com/photos/woman-in-black-sports-bra-and-black-leggings-doing-exercise-CS9ptdGhE0M",
+      "collection": "Activewear · training"
+    },
+    {
+      "id": "home-textile-editorial-04",
+      "name": "Contemporary bedroom linen",
+      "category": "Home Textiles",
+      "image": "https://images.unsplash.com/photo-1790926156965-e5184f7845ee?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Home textiles · bedding. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "jason hu",
+      "imageSource": "https://unsplash.com/photos/minimalist-bedroom-with-blue-bed-726buBHJvpY",
+      "collection": "Home textiles · bedding"
+    },
+    {
+      "id": "home-textile-editorial-05",
+      "name": "Hospitality towel palette",
+      "category": "Home Textiles",
+      "image": "https://images.unsplash.com/photo-1790088229891-4f093b66330b?auto=format&fit=crop&w=1200&q=85",
+      "description": "Curated online editorial reference for Home textiles · towels. Illustrative image only; not a confirmed GGG production style.",
+      "featured": false,
+      "visualType": "editorial-reference",
+      "imageCredit": "rajesh kavinpally",
+      "imageSource": "https://unsplash.com/photos/rolled-colorful-towels-in-stack-t5d71miCBfk",
+      "collection": "Home textiles · towels"
     }
   ]
 }
