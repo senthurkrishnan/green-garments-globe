@@ -1,0 +1,13 @@
+{
+  "name": "green-garments-globe",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Green Garments Globe website and static assets",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "preview": "wrangler preview"
+  },
+  "devDependencies": {
+    "wrangler": "^4.135.0"
+  }
+}
