@@ -2,10 +2,10 @@
 
 ## Admin access setup (one time)
 
-1. Open the GGG development website and choose **Login** (or open `/portal/`).
-2. Select **Create Account** and register with the intended GGG administrator email: `sentur@greengarmentsglobe.co.in`. Use a strong private password. Never share it.
-3. Confirm the email using the message sent by Supabase, then return to the sign-in page.
-4. In the Supabase project, open **SQL Editor** and run the contents of `supabase/admin-access.sql` once. This creates the private administrator allow-list and the access-check function.
+1. In the Supabase project, open **SQL Editor** and run the contents of `supabase/admin-access.sql` once. This creates the private administrator allow-list and the access-check function.
+2. Open the GGG development website and choose **Login** (or open `/portal/`).
+3. Select **Create Account** and register with the intended GGG administrator email: `sentur@greengarmentsglobe.co.in`. Use a strong private password. Never share it.
+4. Confirm the email using the message sent by Supabase, then return to the sign-in page.
 5. In SQL Editor, run the promotion statement shown at the bottom of `supabase/admin-access.sql` (the INSERT into `public.ggg_admins`). It grants admin access only to the confirmed account with that email.
 6. Return to `/portal/` and sign in. The site checks the admin role and redirects an approved administrator to `/admin-workspace/`.
 
