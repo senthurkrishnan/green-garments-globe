@@ -194,6 +194,38 @@
    <div class="lc-group"><h4>Trade, product &amp; brand requirements</h4><div class="lc-tiles"><div class="lc-tile">C-TPAT</div><div class="lc-tile">Digital Product Passport (DPP)</div><div class="lc-tile">UFLPA</div><div class="lc-tile">CTE & CTO</div><div class="lc-tile">CPSIA</div><div class="lc-tile">OEKO-TEX® STANDARD 100</div><div class="lc-tile">FAMA</div></div></div>
   </article>
  </div>
- <p class="lc-note">Brand names and standards are shown as references to licensing and compliance requirements. Their display does not imply that GGG owns, represents, is authorized by, or currently holds any listed licence, certification, audit status or approval. Official logos and artwork can be added where authorized; these initial tiles use typographic brand treatments and custom visual styling.</p>
+ <style>
+/* Recognizable brand marks: official icon artwork is shown separately from the portfolio name. */
+.lc-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:100px;padding:14px 9px;text-align:center;background:#fff;border:1px solid #e8ece8;border-radius:10px;color:#1d2923;font-weight:650;line-height:1.25;box-shadow:0 3px 12px rgba(18,48,33,.035)}
+.lc-tile .lc-brand-mark{display:block;width:auto;height:36px;max-width:116px;object-fit:contain}
+.lc-tile .lc-brand-name{font-size:12px;letter-spacing:.01em}
+.lc-tile .lc-mark-pending{font-size:10px;font-weight:500;color:#7c8981}
+.lc-panel{background:#fbfcfa}
+@media(max-width:850px){.lc-tile{min-height:88px}.lc-tile .lc-brand-mark{height:30px}}
+</style>
+<script>
+(function(){
+ const marks={
+  "Disney":"disney","Marvel":"marvel","Warner Bros.":"warnerbros","DC":"dccomics",
+  "Universal":"universalpictures","DreamWorks":"dreamworks","Pokémon":"pokemon",
+  "Mattel":"mattel","Barbie":"barbie","Hot Wheels":"hotwheels","Sonic the Hedgehog":"sonic",
+  "NASA":"nasa","Netflix":"netflix","The Rolling Stones":"therollingstones",
+  "The Beatles":"thebeatles","Pink Floyd":"pinkfloyd","AC/DC":"acdc","Adidas":"adidas",
+  "Nike":"nike","PUMA":"puma","LEGO":"lego"
+ };
+ document.querySelectorAll("#compliance .lc-panel:first-child .lc-tile").forEach(tile=>{
+  const name=tile.textContent.trim(),slug=marks[name];
+  if(!slug)return;
+  const mark=document.createElement("img");
+  mark.className="lc-brand-mark";mark.alt="";mark.loading="lazy";
+  mark.src="https://cdn.simpleicons.org/"+slug;
+  mark.onerror=()=>mark.remove();
+  const label=document.createElement("span");label.className="lc-brand-name";label.textContent=name;
+  tile.textContent="";tile.append(mark,label);
+  tile.setAttribute("aria-label",name);
+ });
+})();
+</script>
+<p class="lc-note">Brand names and standards are shown as references to licensing and compliance requirements. Their display does not imply that GGG owns, represents, is authorized by, or currently holds any listed licence, certification, audit status or approval. Official logos and artwork can be added where authorized; these initial tiles use typographic brand treatments and custom visual styling.</p>
 </section>
 \n<section class="contact" id="contact"><div class="contact-inner"><div class="section-kicker">05 / LET'S CONNECT</div><h2>Have a product<br>in <em>mind?</em></h2><p>Share your requirement with Green Garments Globe. Our team will review your enquiry and follow up using the contact details you provide.</p><form class="enquiry-form" id="ggg-enquiry-form"><div class="enquiry-fields"><label>Contact name *<input name="contact_name" autocomplete="name" required maxlength="120"></label><label>Company name<input name="company_name" autocomplete="organization" maxlength="180"></label><label>Email address *<input name="email" type="email" autocomplete="email" required maxlength="254"></label><label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>Product department *<select name="department" required><option value="">Select a department</option><option>Knitted Garments</option><option>Denim</option><option>Woven</option><option>Home Textiles</option><option>Activewear</option><option>Innerwear</option><option>Fabric & Materials</option><option>Design & Product Development</option><option>Sports & Performance</option><option>Workwear & Uniforms</option><option>Other</option></select></label><label>Product / style reference<input name="product_name" id="enquiry-product-name" maxlength="180" placeholder="e.g. T-shirt, denim shirt, style reference"></label><label>Estimated quantity<input name="quantity" type="number" min="1" step="1" inputmode="numeric" placeholder="Pieces"></label><label>Required delivery date<input name="delivery_date" type="date"></label><label class="enquiry-message">Requirement details<textarea name="message" rows="5" maxlength="5000" placeholder="Tell us about product specifications, fabric, target price or other requirements."></textarea></label></div><button class="button button-green" id="enquiry-submit" type="submit">Submit product enquiry ↗</button><p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p><small class="enquiry-privacy">Your details will be used by Green Garments Globe to respond to this enquiry.</small></form><div class="contact-actions"><a class="button button-green" href="mailto:sentur@greengarmentsglobe.co.in">Email our team ↗</a><a class="button button-outline" href="https://wa.me/918870014134" target="_blank" rel="noopener">WhatsApp ↗</a></div><div class="contact-details"><div><small>EMAIL</small><a href="mailto:sentur@greengarmentsglobe.co.in">sentur@greengarmentsglobe.co.in</a></div><div><small>WHATSAPP</small><a href="https://wa.me/918870014134">+91 88700 14134</a></div><div><small>LOCATION</small><span>Tiruppur, Tamil Nadu, India</span></div></div></div></section></main><dialog class="product-preview" id="product-preview" aria-labelledby="preview-title"><button class="preview-close" type="button" aria-label="Close product preview">×</button><div class="preview-media"><img id="preview-image" alt=""></div><div class="preview-copy"><p class="section-kicker">GGG PRODUCT PORTFOLIO</p><h2 id="preview-title">Apparel sample</h2><p id="preview-code"></p><p id="preview-description">A sample from the supplied GGG portfolio. Product specifications are confirmed individually during enquiry and development.</p><a class="button button-green" id="preview-enquiry" href="#contact">Enquire about this style ↗</a></div></dialog><footer><b>GREEN GARMENTS GLOBE</b><span>Apparel sourcing · Product development · Manufacturing coordination</span><span>© <span id="year"></span> Green Garments Globe</span></footer><script type="module" src="assets/site.js"></script><script src="assets/knit-costing.js"></script><script src="assets/other-costing.js"></script><script type="module" src="assets/enquiry.js"></script></body></html>
