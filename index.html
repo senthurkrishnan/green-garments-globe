@@ -195,35 +195,41 @@
   </article>
  </div>
  <style>
-/* Recognizable brand marks: official icon artwork is shown separately from the portfolio name. */
-.lc-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:100px;padding:14px 9px;text-align:center;background:#fff;border:1px solid #e8ece8;border-radius:10px;color:#1d2923;font-weight:650;line-height:1.25;box-shadow:0 3px 12px rgba(18,48,33,.035)}
-.lc-tile .lc-brand-mark{display:block;width:auto;height:36px;max-width:116px;object-fit:contain}
-.lc-tile .lc-brand-name{font-size:12px;letter-spacing:.01em}
-.lc-tile .lc-mark-pending{font-size:10px;font-weight:500;color:#7c8981}
-.lc-panel{background:#fbfcfa}
-@media(max-width:850px){.lc-tile{min-height:88px}.lc-tile .lc-brand-mark{height:30px}}
+/* Brand-inspired typographic treatments using colour and type only; no restricted logo artwork. */
+#compliance .lc-tile{display:flex;align-items:center;justify-content:center;min-height:76px;padding:12px 10px;text-align:center;background:#fff;border:1px solid #e8ece8;border-radius:10px;color:#26372f;font:700 12px Manrope,sans-serif;line-height:1.25;box-shadow:0 3px 12px rgba(18,48,33,.035);overflow-wrap:anywhere}
+#compliance .lc-panel{background:#fbfcfa}
+#compliance .lc-tile.brand-disney{color:#0872b9;font-family:Georgia,serif;font-size:19px;font-style:italic;font-weight:700;letter-spacing:-1px}
+#compliance .lc-tile.brand-marvel{background:#ed1d24;color:#fff;border-color:#ed1d24;font-size:18px;font-weight:900;letter-spacing:.5px}
+#compliance .lc-tile.brand-warner{color:#17345c;border:2px solid #c6a45a;font-family:Georgia,serif;font-size:17px}
+#compliance .lc-tile.brand-dc{background:#0876bd;color:#fff;border-color:#0876bd;font-size:22px;font-weight:900}
+#compliance .lc-tile.brand-universal{color:#17345c;font-family:Georgia,serif;font-size:16px;letter-spacing:1px}
+#compliance .lc-tile.brand-dreamworks{color:#234c76;font-family:Georgia,serif;font-size:15px;font-style:italic}
+#compliance .lc-tile.brand-pokemon{color:#2764ad;font-size:16px;font-weight:900;letter-spacing:-.5px;text-shadow:1px 1px 0 #f4d23d}
+#compliance .lc-tile.brand-mattel{background:#e52330;color:#fff;border-radius:50%;border-color:#e52330;font-size:15px;font-weight:900}
+#compliance .lc-tile.brand-barbie{color:#e0218a;font-family:Georgia,serif;font-size:18px;font-style:italic}
+#compliance .lc-tile.brand-hotwheels{color:#df292e;font-style:italic;font-size:15px;font-weight:900}
+#compliance .lc-tile.brand-nasa{color:#fff;background:#17468a;border-color:#17468a;font-size:18px;font-weight:900;letter-spacing:1px}
+#compliance .lc-tile.brand-netflix{color:#e50914;font-size:20px;font-weight:900;letter-spacing:1px}
+#compliance .lc-tile.brand-nike{color:#111;font-size:22px;font-style:italic;font-weight:900}
+#compliance .lc-tile.brand-adidas{color:#111;font-size:19px;font-weight:900;letter-spacing:1px}
+#compliance .lc-tile.brand-lego{background:#e31e24;color:#ffdf00;border:3px solid #ffdf00;border-radius:8px;font-size:17px;font-weight:900;text-shadow:1px 1px #9b151b}
+#compliance .lc-tile.compliance-mark{border-left:4px solid #5a8a69;background:#fff;color:#244a39;font-size:13px;letter-spacing:.02em}
+#compliance .lc-tile.compliance-mark:nth-child(3n){border-left-color:#b69a58}
+@media(max-width:850px){#compliance .lc-tile{min-height:68px;padding:10px 7px}}
 </style>
 <script>
 (function(){
- const marks={
-  "Disney":"disney","Marvel":"marvel","Warner Bros.":"warnerbros","DC":"dccomics",
-  "Universal":"universalpictures","DreamWorks":"dreamworks","Pokémon":"pokemon",
-  "Mattel":"mattel","Barbie":"barbie","Hot Wheels":"hotwheels","Sonic the Hedgehog":"sonic",
-  "NASA":"nasa","Netflix":"netflix","The Rolling Stones":"therollingstones",
-  "The Beatles":"thebeatles","Pink Floyd":"pinkfloyd","AC/DC":"acdc","Adidas":"adidas",
-  "Nike":"nike","PUMA":"puma","LEGO":"lego"
+ const styles={
+  "Disney":"brand-disney","Marvel":"brand-marvel","Warner Bros.":"brand-warner","DC":"brand-dc",
+  "Universal":"brand-universal","DreamWorks":"brand-dreamworks","Pokémon":"brand-pokemon",
+  "Mattel":"brand-mattel","Barbie":"brand-barbie","Hot Wheels":"brand-hotwheels",
+  "NASA":"brand-nasa","Netflix":"brand-netflix","Nike":"brand-nike","Adidas":"brand-adidas","LEGO":"brand-lego"
  };
  document.querySelectorAll("#compliance .lc-panel:first-child .lc-tile").forEach(tile=>{
-  const name=tile.textContent.trim(),slug=marks[name];
-  if(!slug)return;
-  const mark=document.createElement("img");
-  mark.className="lc-brand-mark";mark.alt="";mark.loading="lazy";
-  mark.src="https://cdn.simpleicons.org/"+slug;
-  mark.onerror=()=>mark.remove();
-  const label=document.createElement("span");label.className="lc-brand-name";label.textContent=name;
-  tile.textContent="";tile.append(mark,label);
-  tile.setAttribute("aria-label",name);
+  const cls=styles[tile.textContent.trim()];
+  if(cls)tile.classList.add(cls);
  });
+ document.querySelectorAll("#compliance .lc-panel:nth-child(2) .lc-tile").forEach(tile=>tile.classList.add("compliance-mark"));
 })();
 </script>
 <p class="lc-note">Brand names and standards are shown as references to licensing and compliance requirements. Their display does not imply that GGG owns, represents, is authorized by, or currently holds any listed licence, certification, audit status or approval. Official logos and artwork can be added where authorized; these initial tiles use typographic brand treatments and custom visual styling.</p>
