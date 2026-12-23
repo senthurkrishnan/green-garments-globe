@@ -1,2849 +1,1668 @@
-{
-
+﻿{
     "products":  [
                      {
                          "id":  "hangers-001",
                          "name":  "GGG-STRIKES 01",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 01.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-002",
                          "name":  "GGG-STRIKES 02",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 02.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-003",
                          "name":  "GGG-STRIKES 03",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 03.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-004",
                          "name":  "GGG-STRIKES 04",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 04.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-005",
                          "name":  "GGG-STRIKES 05",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 05.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-006",
                          "name":  "GGG-STRIKES 06",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 06.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-007",
                          "name":  "GGG-STRIKES 07",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 07.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-008",
                          "name":  "GGG-STRIKES 08",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 08.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-009",
                          "name":  "GGG-STRIKES 09",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 09.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "hangers-010",
                          "name":  "GGG-STRIKES 10",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Hangers",
                          "image":  "assets/products/hangers/GGG-STRIKES 10.jpeg",
-                         "category":  "Hangers"
+                         "description":  "Hangers apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-001",
                          "name":  "GGG - Infants 01",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 01.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-002",
                          "name":  "GGG - Infants 02",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 02.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-003",
                          "name":  "GGG - Infants 03",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 03.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-004",
                          "name":  "GGG - Infants 04",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 04.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-005",
                          "name":  "GGG - Infants 05",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 05.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-006",
                          "name":  "GGG - Infants 06",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 06.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-007",
                          "name":  "GGG - Infants 07",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 07.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-008",
                          "name":  "GGG - Infants 08",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 08.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-009",
                          "name":  "GGG - Infants 09",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 09.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-010",
                          "name":  "GGG - Infants 10",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 10.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-011",
                          "name":  "GGG - Infants 11",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 11.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-012",
                          "name":  "GGG - Infants 12",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 12.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-013",
                          "name":  "GGG - Infants 13",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 13.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-014",
                          "name":  "GGG - Infants 14",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 14.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-015",
                          "name":  "GGG - Infants 15",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 15.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-016",
                          "name":  "GGG - Infants 16",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 16.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-017",
                          "name":  "GGG - Infants 17",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 17.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-018",
                          "name":  "GGG - Infants 18",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 18.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-019",
                          "name":  "GGG - Infants 19",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 19.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-020",
                          "name":  "GGG - Infants 20",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 20.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-021",
                          "name":  "GGG - Infants 21",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 21.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-022",
                          "name":  "GGG - Infants 22",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 22.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-023",
                          "name":  "GGG - Infants 23",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 23.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-024",
                          "name":  "GGG - Infants 24",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 24.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-025",
                          "name":  "GGG - Infants 25",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 25.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-026",
                          "name":  "GGG - Infants 26",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 26.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-027",
                          "name":  "GGG - Infants 27",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 27.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-028",
                          "name":  "GGG - Infants 28",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 28.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-029",
                          "name":  "GGG - Infants 29",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 29.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-030",
                          "name":  "GGG - Infants 30",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 30.jpeg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "infants-031",
                          "name":  "GGG - Infants 31",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Infants",
                          "image":  "assets/products/infants/GGG - Infants 31.jpg",
-                         "category":  "Infants"
+                         "description":  "Infants apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-001",
                          "name":  "GGG - Kids 1",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 1.jpeg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-002",
                          "name":  "GGG - Kids 10",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 10.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-003",
                          "name":  "GGG - Kids 11",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 11.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-004",
                          "name":  "GGG - Kids 12",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 12.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-005",
                          "name":  "GGG - Kids 13",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 13.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-006",
                          "name":  "GGG - Kids 14",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 14.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-007",
                          "name":  "GGG - Kids 15",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 15.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-008",
                          "name":  "GGG - Kids 16",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 16.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-009",
                          "name":  "GGG - Kids 17",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 17.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-010",
                          "name":  "GGG - Kids 18",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 18.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-011",
                          "name":  "GGG - Kids 19",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 19.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-012",
                          "name":  "GGG - Kids 2",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 2.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-013",
                          "name":  "GGG - Kids 20",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 20.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-014",
                          "name":  "GGG - Kids 21",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 21.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-015",
                          "name":  "GGG - Kids 22",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 22.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-016",
                          "name":  "GGG - Kids 23",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 23.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-017",
                          "name":  "GGG - Kids 24",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 24.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-018",
                          "name":  "GGG - Kids 25",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 25.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-019",
                          "name":  "GGG - Kids 26",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 26.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-020",
                          "name":  "GGG - Kids 27",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 27.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-021",
                          "name":  "GGG - Kids 28",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 28.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-022",
                          "name":  "GGG - Kids 29",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 29.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-023",
                          "name":  "GGG - Kids 3",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 3.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-024",
                          "name":  "GGG - Kids 30",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 30.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-025",
                          "name":  "GGG - Kids 31",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 31.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-026",
                          "name":  "GGG - Kids 32",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 32.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-027",
                          "name":  "GGG - Kids 33",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 33.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-028",
                          "name":  "GGG - Kids 34",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 34.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-029",
                          "name":  "GGG - Kids 35",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 35.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-030",
                          "name":  "GGG - Kids 36",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 36.jpeg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-031",
                          "name":  "GGG - Kids 37",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 37.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-032",
                          "name":  "GGG - Kids 38",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 38.jpeg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-033",
                          "name":  "GGG - Kids 39",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 39.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-034",
                          "name":  "GGG - Kids 4",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 4.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-035",
                          "name":  "GGG - Kids 40",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 40.jpeg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-036",
                          "name":  "GGG - Kids 41",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 41.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-037",
                          "name":  "GGG - Kids 42",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 42.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-038",
                          "name":  "GGG - Kids 43",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 43.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-039",
                          "name":  "GGG - Kids 44",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 44.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-040",
                          "name":  "GGG - Kids 45",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 45.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-041",
                          "name":  "GGG - Kids 46",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 46.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-042",
                          "name":  "GGG - Kids 47",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 47.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-043",
                          "name":  "GGG - Kids 48",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 48.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-044",
                          "name":  "GGG - Kids 49",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 49.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-045",
                          "name":  "GGG - Kids 5",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 5.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-046",
                          "name":  "GGG - Kids 50",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 50.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-047",
                          "name":  "GGG - Kids 51",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 51.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-048",
                          "name":  "GGG - Kids 52",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 52.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-049",
                          "name":  "GGG - Kids 53",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 53.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-050",
                          "name":  "GGG - Kids 54",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 54.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-051",
                          "name":  "GGG - Kids 55",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 55.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-052",
                          "name":  "GGG - Kids 56",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 56.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-053",
                          "name":  "GGG - Kids 57",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 57.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-054",
                          "name":  "GGG - Kids 58",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 58.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-055",
                          "name":  "GGG - Kids 59",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 59.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-056",
                          "name":  "GGG - Kids 6",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 6.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-057",
                          "name":  "GGG - Kids 60",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 60.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-058",
                          "name":  "GGG - Kids 61",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 61.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-059",
                          "name":  "GGG - Kids 62",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 62.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-060",
                          "name":  "GGG - Kids 63",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 63.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-061",
                          "name":  "GGG - Kids 64",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 64.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-062",
                          "name":  "GGG - Kids 65",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 65.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-063",
                          "name":  "GGG - Kids 66",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 66.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-064",
                          "name":  "GGG - Kids 67",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 67.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-065",
                          "name":  "GGG - Kids 68",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 68.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-066",
                          "name":  "GGG - Kids 69",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 69.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-067",
                          "name":  "GGG - Kids 7",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 7.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-068",
                          "name":  "GGG - Kids 70",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 70.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-069",
                          "name":  "GGG - Kids 71",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 71.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-070",
                          "name":  "GGG - Kids 72",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 72.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-071",
                          "name":  "GGG - Kids 73",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 73.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-072",
                          "name":  "GGG - Kids 74",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 74.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-073",
                          "name":  "GGG - Kids 75",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 75.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-074",
                          "name":  "GGG - Kids 76",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 76.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-075",
                          "name":  "GGG - Kids 77",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 77.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-076",
                          "name":  "GGG - Kids 78",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 78.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-077",
                          "name":  "GGG - Kids 79",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 79.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-078",
                          "name":  "GGG - Kids 8",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 8.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-079",
                          "name":  "GGG - Kids 80",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 80.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-080",
                          "name":  "GGG - Kids 81",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 81.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-081",
                          "name":  "GGG - Kids 82",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 82.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-082",
                          "name":  "GGG - Kids 83",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 83.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-083",
                          "name":  "GGG - Kids 84",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 84.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "kids-084",
                          "name":  "GGG - Kids 9",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Kids",
                          "image":  "assets/products/kids/GGG - Kids 9.jpg",
-                         "category":  "Kids"
+                         "description":  "Kids apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-001",
                          "name":  "GGG - MENS 1",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 1.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-002",
                          "name":  "GGG - MENS 10",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 10.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-003",
                          "name":  "GGG - MENS 11",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 11.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-004",
                          "name":  "GGG - MENS 12",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 12.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-005",
                          "name":  "GGG - MENS 13",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 13.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-006",
                          "name":  "GGG - MENS 14",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 14.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-007",
                          "name":  "GGG - MENS 15",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 15.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-008",
                          "name":  "GGG - MENS 16",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 16.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-009",
                          "name":  "GGG - MENS 17",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 17.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-010",
                          "name":  "GGG - MENS 18",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 18.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-011",
                          "name":  "GGG - MENS 19",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 19.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-012",
                          "name":  "GGG - MENS 2",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 2.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-013",
                          "name":  "GGG - MENS 20",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 20.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-014",
                          "name":  "GGG - MENS 21",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 21.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-015",
                          "name":  "GGG - MENS 22",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 22.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-016",
                          "name":  "GGG - MENS 23",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 23.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-017",
                          "name":  "GGG - MENS 24",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 24.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-018",
                          "name":  "GGG - MENS 25",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 25.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-019",
                          "name":  "GGG - MENS 26",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 26.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-020",
                          "name":  "GGG - MENS 27",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 27.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-021",
                          "name":  "GGG - MENS 28",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 28.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-022",
                          "name":  "GGG - MENS 29",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 29.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-023",
                          "name":  "GGG - MENS 3",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 3.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-024",
                          "name":  "GGG - MENS 30",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 30.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-025",
                          "name":  "GGG - MENS 31",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 31.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-026",
                          "name":  "GGG - MENS 32",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 32.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-027",
                          "name":  "GGG - MENS 33",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 33.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-028",
                          "name":  "GGG - MENS 34",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 34.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-029",
                          "name":  "GGG - MENS 35",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 35.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-030",
                          "name":  "GGG - MENS 36",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 36.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-031",
                          "name":  "GGG - MENS 37",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 37.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-032",
                          "name":  "GGG - MENS 38",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 38.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-033",
                          "name":  "GGG - MENS 39",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 39.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-034",
                          "name":  "GGG - MENS 4",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 4.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-035",
                          "name":  "GGG - MENS 40",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 40.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-036",
                          "name":  "GGG - MENS 41",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 41.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-037",
                          "name":  "GGG - MENS 42",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 42.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-038",
                          "name":  "GGG - MENS 43",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 43.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-039",
                          "name":  "GGG - MENS 5",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 5.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-040",
                          "name":  "GGG - MENS 6",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 6.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-041",
                          "name":  "GGG - MENS 7",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 7.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-042",
                          "name":  "GGG - MENS 8",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 8.jpeg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "mens-043",
                          "name":  "GGG - MENS 9",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Men",
                          "image":  "assets/products/mens/GGG - MENS 9.jpg",
-                         "category":  "Men"
+                         "description":  "Men apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-001",
                          "name":  "GGG-WOMENS \u0026 LADIES  01",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  01.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-002",
                          "name":  "GGG-WOMENS \u0026 LADIES  02",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  02.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-003",
                          "name":  "GGG-WOMENS \u0026 LADIES  03",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  03.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-004",
                          "name":  "GGG-WOMENS \u0026 LADIES  04",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  04.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-005",
                          "name":  "GGG-WOMENS \u0026 LADIES  05",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  05.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-006",
                          "name":  "GGG-WOMENS \u0026 LADIES  06",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  06.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-007",
                          "name":  "GGG-WOMENS \u0026 LADIES  07",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  07.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-008",
                          "name":  "GGG-WOMENS \u0026 LADIES  08",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  08.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-009",
                          "name":  "GGG-WOMENS \u0026 LADIES  09",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  09.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-010",
                          "name":  "GGG-WOMENS \u0026 LADIES  10",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  10.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-011",
                          "name":  "GGG-WOMENS \u0026 LADIES  11",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  11.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-012",
                          "name":  "GGG-WOMENS \u0026 LADIES  12",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  12.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-013",
                          "name":  "GGG-WOMENS \u0026 LADIES  13",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  13.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-014",
                          "name":  "GGG-WOMENS \u0026 LADIES  14",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  14.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-015",
                          "name":  "GGG-WOMENS \u0026 LADIES  15",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  15.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-016",
                          "name":  "GGG-WOMENS \u0026 LADIES  16",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  16.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-017",
                          "name":  "GGG-WOMENS \u0026 LADIES  17",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  17.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-018",
                          "name":  "GGG-WOMENS \u0026 LADIES  18",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  18.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-019",
                          "name":  "GGG-WOMENS \u0026 LADIES  19",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  19.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-020",
                          "name":  "GGG-WOMENS \u0026 LADIES  20",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  20.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-021",
                          "name":  "GGG-WOMENS \u0026 LADIES  21",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  21.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-022",
                          "name":  "GGG-WOMENS \u0026 LADIES  22",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  22.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-023",
                          "name":  "GGG-WOMENS \u0026 LADIES  23",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  23.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-024",
                          "name":  "GGG-WOMENS \u0026 LADIES  24",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  24.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-025",
                          "name":  "GGG-WOMENS \u0026 LADIES  25",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  25.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-026",
                          "name":  "GGG-WOMENS \u0026 LADIES  26",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  26.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-027",
                          "name":  "GGG-WOMENS \u0026 LADIES  27",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  27.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-028",
                          "name":  "GGG-WOMENS \u0026 LADIES  28",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  28.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-029",
                          "name":  "GGG-WOMENS \u0026 LADIES  29",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  29.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-030",
                          "name":  "GGG-WOMENS \u0026 LADIES  30",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  30.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-031",
                          "name":  "GGG-WOMENS \u0026 LADIES  31",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  31.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-032",
                          "name":  "GGG-WOMENS \u0026 LADIES  32",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  32.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-033",
                          "name":  "GGG-WOMENS \u0026 LADIES  33",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  33.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-034",
                          "name":  "GGG-WOMENS \u0026 LADIES  34",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  34.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-035",
                          "name":  "GGG-WOMENS \u0026 LADIES  35",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  35.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-036",
                          "name":  "GGG-WOMENS \u0026 LADIES  36",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  36.jpeg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-037",
                          "name":  "GGG-WOMENS \u0026 LADIES  37",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  37.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-038",
                          "name":  "GGG-WOMENS \u0026 LADIES  38",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  38.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-039",
                          "name":  "GGG-WOMENS \u0026 LADIES  39",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  39.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      },
                      {
                          "id":  "womens-040",
                          "name":  "GGG-WOMENS \u0026 LADIES  40",
-                         "description":  "Apparel collection from Green Garments Globe.",
-                         "featured":  false,
+                         "category":  "Women \u0026 Ladies",
                          "image":  "assets/products/womens/GGG-WOMENS \u0026 LADIES  40.jpg",
-                         "category":  "Women \u0026 Ladies"
+                         "description":  "Women \u0026 Ladies apparel sample from the Green Garments Globe product collection.",
+                         "featured":  false
                      }
                  ]
-}
-
-  "products": [
-    {
-      "id": "mens-001",
-      "name": "DSC02858",
-      "category": "Men",
-      "image": "assets/products/mens-001.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "mens-002",
-      "name": "DSC02859",
-      "category": "Men",
-      "image": "assets/products/mens-002.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "mens-003",
-      "name": "DSC02862",
-      "category": "Men",
-      "image": "assets/products/mens-003.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "mens-004",
-      "name": "DSC02869",
-      "category": "Men",
-      "image": "assets/products/mens-004.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "mens-005",
-      "name": "DSC02897",
-      "category": "Men",
-      "image": "assets/products/mens-005.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-006",
-      "name": "DSC02898",
-      "category": "Men",
-      "image": "assets/products/mens-006.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-007",
-      "name": "DSC02899",
-      "category": "Men",
-      "image": "assets/products/mens-007.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-008",
-      "name": "DSC02900",
-      "category": "Men",
-      "image": "assets/products/mens-008.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-009",
-      "name": "DSC02901",
-      "category": "Men",
-      "image": "assets/products/mens-009.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-010",
-      "name": "DSC02902",
-      "category": "Men",
-      "image": "assets/products/mens-010.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-011",
-      "name": "DSC02903",
-      "category": "Men",
-      "image": "assets/products/mens-011.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-012",
-      "name": "DSC02904",
-      "category": "Men",
-      "image": "assets/products/mens-012.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-013",
-      "name": "DSC02905",
-      "category": "Men",
-      "image": "assets/products/mens-013.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-014",
-      "name": "DSC02906",
-      "category": "Men",
-      "image": "assets/products/mens-014.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-015",
-      "name": "DSC02907",
-      "category": "Men",
-      "image": "assets/products/mens-015.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-016",
-      "name": "DSC02908",
-      "category": "Men",
-      "image": "assets/products/mens-016.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-017",
-      "name": "DSC02909",
-      "category": "Men",
-      "image": "assets/products/mens-017.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-018",
-      "name": "DSC02910",
-      "category": "Men",
-      "image": "assets/products/mens-018.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "mens-019",
-      "name": "DSC02911",
-      "category": "Men",
-      "image": "assets/products/mens-019.webp",
-      "description": "Men apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-001",
-      "name": "181166",
-      "category": "Women",
-      "image": "assets/products/womens-001.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "womens-002",
-      "name": "CK100365",
-      "category": "Women",
-      "image": "assets/products/womens-002.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "womens-003",
-      "name": "CK100975",
-      "category": "Women",
-      "image": "assets/products/womens-003.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "womens-004",
-      "name": "CK100976",
-      "category": "Women",
-      "image": "assets/products/womens-004.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "womens-005",
-      "name": "CK100980",
-      "category": "Women",
-      "image": "assets/products/womens-005.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-006",
-      "name": "CK100981",
-      "category": "Women",
-      "image": "assets/products/womens-006.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-007",
-      "name": "CK100984",
-      "category": "Women",
-      "image": "assets/products/womens-007.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-008",
-      "name": "CK100985",
-      "category": "Women",
-      "image": "assets/products/womens-008.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-009",
-      "name": "CK100996",
-      "category": "Women",
-      "image": "assets/products/womens-009.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-010",
-      "name": "CK100997",
-      "category": "Women",
-      "image": "assets/products/womens-010.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-011",
-      "name": "CK100998",
-      "category": "Women",
-      "image": "assets/products/womens-011.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-012",
-      "name": "CK100999",
-      "category": "Women",
-      "image": "assets/products/womens-012.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-013",
-      "name": "CK101029 Rev",
-      "category": "Women",
-      "image": "assets/products/womens-013.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-014",
-      "name": "CK101034",
-      "category": "Women",
-      "image": "assets/products/womens-014.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-015",
-      "name": "DSC02864",
-      "category": "Women",
-      "image": "assets/products/womens-015.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-016",
-      "name": "DSC02865",
-      "category": "Women",
-      "image": "assets/products/womens-016.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-017",
-      "name": "DSC02866",
-      "category": "Women",
-      "image": "assets/products/womens-017.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-018",
-      "name": "DSC02868",
-      "category": "Women",
-      "image": "assets/products/womens-018.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-019",
-      "name": "DSC02870",
-      "category": "Women",
-      "image": "assets/products/womens-019.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-020",
-      "name": "DSC02871",
-      "category": "Women",
-      "image": "assets/products/womens-020.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-021",
-      "name": "DSC02873",
-      "category": "Women",
-      "image": "assets/products/womens-021.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-022",
-      "name": "DSC02888",
-      "category": "Women",
-      "image": "assets/products/womens-022.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-023",
-      "name": "DSC02889",
-      "category": "Women",
-      "image": "assets/products/womens-023.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-024",
-      "name": "DSC02890",
-      "category": "Women",
-      "image": "assets/products/womens-024.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-025",
-      "name": "DSC02892",
-      "category": "Women",
-      "image": "assets/products/womens-025.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-026",
-      "name": "P167076 Development Sample Option 2",
-      "category": "Women",
-      "image": "assets/products/womens-026.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-027",
-      "name": "P181172",
-      "category": "Women",
-      "image": "assets/products/womens-027.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-028",
-      "name": "P181177",
-      "category": "Women",
-      "image": "assets/products/womens-028.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-029",
-      "name": "WE100147",
-      "category": "Women",
-      "image": "assets/products/womens-029.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-030",
-      "name": "WE100152",
-      "category": "Women",
-      "image": "assets/products/womens-030.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-031",
-      "name": "WE100154",
-      "category": "Women",
-      "image": "assets/products/womens-031.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-032",
-      "name": "WE100155",
-      "category": "Women",
-      "image": "assets/products/womens-032.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-033",
-      "name": "WE100156",
-      "category": "Women",
-      "image": "assets/products/womens-033.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "womens-034",
-      "name": "WE100157",
-      "category": "Women",
-      "image": "assets/products/womens-034.webp",
-      "description": "Women apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-001",
-      "name": "CK100635",
-      "category": "Kids",
-      "image": "assets/products/kids-001.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "kids-002",
-      "name": "CK100636",
-      "category": "Kids",
-      "image": "assets/products/kids-002.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "kids-003",
-      "name": "CK100637",
-      "category": "Kids",
-      "image": "assets/products/kids-003.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "kids-004",
-      "name": "CK100638",
-      "category": "Kids",
-      "image": "assets/products/kids-004.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "kids-005",
-      "name": "CK100639  (T SHIRT)",
-      "category": "Kids",
-      "image": "assets/products/kids-005.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-006",
-      "name": "CK100639",
-      "category": "Kids",
-      "image": "assets/products/kids-006.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-007",
-      "name": "CK100640",
-      "category": "Kids",
-      "image": "assets/products/kids-007.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-008",
-      "name": "CK100650 Shipment & License Sampe",
-      "category": "Kids",
-      "image": "assets/products/kids-008.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-009",
-      "name": "CK100651",
-      "category": "Kids",
-      "image": "assets/products/kids-009.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-010",
-      "name": "CK100652",
-      "category": "Kids",
-      "image": "assets/products/kids-010.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-011",
-      "name": "CK100654",
-      "category": "Kids",
-      "image": "assets/products/kids-011.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-012",
-      "name": "CK100655",
-      "category": "Kids",
-      "image": "assets/products/kids-012.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-013",
-      "name": "CK100676",
-      "category": "Kids",
-      "image": "assets/products/kids-013.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-014",
-      "name": "CK100677",
-      "category": "Kids",
-      "image": "assets/products/kids-014.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-015",
-      "name": "CK100678",
-      "category": "Kids",
-      "image": "assets/products/kids-015.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-016",
-      "name": "CK100679",
-      "category": "Kids",
-      "image": "assets/products/kids-016.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-017",
-      "name": "CK100707",
-      "category": "Kids",
-      "image": "assets/products/kids-017.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-018",
-      "name": "CK100708",
-      "category": "Kids",
-      "image": "assets/products/kids-018.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-019",
-      "name": "CK100709",
-      "category": "Kids",
-      "image": "assets/products/kids-019.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-020",
-      "name": "CK100710",
-      "category": "Kids",
-      "image": "assets/products/kids-020.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-021",
-      "name": "CK100711",
-      "category": "Kids",
-      "image": "assets/products/kids-021.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-022",
-      "name": "CK100712",
-      "category": "Kids",
-      "image": "assets/products/kids-022.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-023",
-      "name": "CK100713",
-      "category": "Kids",
-      "image": "assets/products/kids-023.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-024",
-      "name": "CK100714",
-      "category": "Kids",
-      "image": "assets/products/kids-024.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-025",
-      "name": "CK100723",
-      "category": "Kids",
-      "image": "assets/products/kids-025.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-026",
-      "name": "CK100727",
-      "category": "Kids",
-      "image": "assets/products/kids-026.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-027",
-      "name": "CK100731",
-      "category": "Kids",
-      "image": "assets/products/kids-027.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-028",
-      "name": "CK100736",
-      "category": "Kids",
-      "image": "assets/products/kids-028.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-029",
-      "name": "CK100739",
-      "category": "Kids",
-      "image": "assets/products/kids-029.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-030",
-      "name": "CK100971",
-      "category": "Kids",
-      "image": "assets/products/kids-030.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-031",
-      "name": "CK100973",
-      "category": "Kids",
-      "image": "assets/products/kids-031.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-032",
-      "name": "CK100974",
-      "category": "Kids",
-      "image": "assets/products/kids-032.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-033",
-      "name": "CK100977",
-      "category": "Kids",
-      "image": "assets/products/kids-033.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-034",
-      "name": "CK100978",
-      "category": "Kids",
-      "image": "assets/products/kids-034.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-035",
-      "name": "CK100982",
-      "category": "Kids",
-      "image": "assets/products/kids-035.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-036",
-      "name": "CK100983",
-      "category": "Kids",
-      "image": "assets/products/kids-036.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-037",
-      "name": "CK100986",
-      "category": "Kids",
-      "image": "assets/products/kids-037.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-038",
-      "name": "CK100988",
-      "category": "Kids",
-      "image": "assets/products/kids-038.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-039",
-      "name": "CK100991",
-      "category": "Kids",
-      "image": "assets/products/kids-039.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-040",
-      "name": "CK100992",
-      "category": "Kids",
-      "image": "assets/products/kids-040.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-041",
-      "name": "CK100995",
-      "category": "Kids",
-      "image": "assets/products/kids-041.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-042",
-      "name": "CK101000",
-      "category": "Kids",
-      "image": "assets/products/kids-042.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-043",
-      "name": "CK101001",
-      "category": "Kids",
-      "image": "assets/products/kids-043.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-044",
-      "name": "CK101002",
-      "category": "Kids",
-      "image": "assets/products/kids-044.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-045",
-      "name": "CK101003",
-      "category": "Kids",
-      "image": "assets/products/kids-045.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-046",
-      "name": "CK101004",
-      "category": "Kids",
-      "image": "assets/products/kids-046.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-047",
-      "name": "CK101005",
-      "category": "Kids",
-      "image": "assets/products/kids-047.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-048",
-      "name": "CK101006",
-      "category": "Kids",
-      "image": "assets/products/kids-048.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-049",
-      "name": "CK101007",
-      "category": "Kids",
-      "image": "assets/products/kids-049.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-050",
-      "name": "CK101019",
-      "category": "Kids",
-      "image": "assets/products/kids-050.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-051",
-      "name": "CK101020",
-      "category": "Kids",
-      "image": "assets/products/kids-051.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-052",
-      "name": "CK101022",
-      "category": "Kids",
-      "image": "assets/products/kids-052.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-053",
-      "name": "CK101023",
-      "category": "Kids",
-      "image": "assets/products/kids-053.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-054",
-      "name": "CK101024",
-      "category": "Kids",
-      "image": "assets/products/kids-054.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-055",
-      "name": "CK101025",
-      "category": "Kids",
-      "image": "assets/products/kids-055.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-056",
-      "name": "CK101026",
-      "category": "Kids",
-      "image": "assets/products/kids-056.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-057",
-      "name": "CK101027",
-      "category": "Kids",
-      "image": "assets/products/kids-057.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-058",
-      "name": "CK101028",
-      "category": "Kids",
-      "image": "assets/products/kids-058.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-059",
-      "name": "CK101030",
-      "category": "Kids",
-      "image": "assets/products/kids-059.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-060",
-      "name": "CK101031",
-      "category": "Kids",
-      "image": "assets/products/kids-060.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-061",
-      "name": "CK101032",
-      "category": "Kids",
-      "image": "assets/products/kids-061.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-062",
-      "name": "CK101033",
-      "category": "Kids",
-      "image": "assets/products/kids-062.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-063",
-      "name": "CK101045",
-      "category": "Kids",
-      "image": "assets/products/kids-063.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-064",
-      "name": "CK101051",
-      "category": "Kids",
-      "image": "assets/products/kids-064.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-065",
-      "name": "CK101053",
-      "category": "Kids",
-      "image": "assets/products/kids-065.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-066",
-      "name": "DSC02867",
-      "category": "Kids",
-      "image": "assets/products/kids-066.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-067",
-      "name": "DSC02874",
-      "category": "Kids",
-      "image": "assets/products/kids-067.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-068",
-      "name": "DSC02875",
-      "category": "Kids",
-      "image": "assets/products/kids-068.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-069",
-      "name": "DSC02876",
-      "category": "Kids",
-      "image": "assets/products/kids-069.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-070",
-      "name": "DSC02877",
-      "category": "Kids",
-      "image": "assets/products/kids-070.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-071",
-      "name": "DSC02881",
-      "category": "Kids",
-      "image": "assets/products/kids-071.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-072",
-      "name": "DSC02882",
-      "category": "Kids",
-      "image": "assets/products/kids-072.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-073",
-      "name": "DSC02891",
-      "category": "Kids",
-      "image": "assets/products/kids-073.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-074",
-      "name": "P162660",
-      "category": "Kids",
-      "image": "assets/products/kids-074.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-075",
-      "name": "P162666",
-      "category": "Kids",
-      "image": "assets/products/kids-075.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-076",
-      "name": "P162668 Rev",
-      "category": "Kids",
-      "image": "assets/products/kids-076.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-077",
-      "name": "P162677",
-      "category": "Kids",
-      "image": "assets/products/kids-077.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-078",
-      "name": "P181189 Rev",
-      "category": "Kids",
-      "image": "assets/products/kids-078.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-079",
-      "name": "WE100102",
-      "category": "Kids",
-      "image": "assets/products/kids-079.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "kids-080",
-      "name": "WE100107",
-      "category": "Kids",
-      "image": "assets/products/kids-080.webp",
-      "description": "Kids apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-001",
-      "name": "CK100733",
-      "category": "Infants",
-      "image": "assets/products/infants-001.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "infants-002",
-      "name": "CK101046",
-      "category": "Infants",
-      "image": "assets/products/infants-002.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "infants-003",
-      "name": "DSC02855",
-      "category": "Infants",
-      "image": "assets/products/infants-003.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "infants-004",
-      "name": "DSC02856",
-      "category": "Infants",
-      "image": "assets/products/infants-004.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": true
-    },
-    {
-      "id": "infants-005",
-      "name": "DSC02857",
-      "category": "Infants",
-      "image": "assets/products/infants-005.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-006",
-      "name": "DSC04643",
-      "category": "Infants",
-      "image": "assets/products/infants-006.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-007",
-      "name": "DSC04644",
-      "category": "Infants",
-      "image": "assets/products/infants-007.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-008",
-      "name": "DSC04646",
-      "category": "Infants",
-      "image": "assets/products/infants-008.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-009",
-      "name": "DSC04648",
-      "category": "Infants",
-      "image": "assets/products/infants-009.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-010",
-      "name": "DSC04650",
-      "category": "Infants",
-      "image": "assets/products/infants-010.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-011",
-      "name": "DSC04651",
-      "category": "Infants",
-      "image": "assets/products/infants-011.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-012",
-      "name": "DSC04670",
-      "category": "Infants",
-      "image": "assets/products/infants-012.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-013",
-      "name": "DSC04671",
-      "category": "Infants",
-      "image": "assets/products/infants-013.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    },
-    {
-      "id": "infants-014",
-      "name": "DSC04672",
-      "category": "Infants",
-      "image": "assets/products/infants-014.webp",
-      "description": "Infants apparel sample from the Green Garments Globe product collection.",
-      "featured": false
-    }
-  ]
 }
