@@ -1,0 +1,159 @@
+{
+  "catalogue_title": "GGG Product & Sourcing Catalogue",
+  "departments": [
+    {
+      "name": "Men",
+      "slug": "men",
+      "subcategories": [
+        "T-Shirts & Polos",
+        "Knitted Shirts",
+        "Woven Shirts",
+        "Sweatshirts & Hoodies",
+        "Jeans & Denim",
+        "Trousers & Chinos",
+        "Shorts",
+        "Jackets & Outerwear",
+        "Activewear",
+        "Innerwear & Loungewear"
+      ]
+    },
+    {
+      "name": "Women",
+      "slug": "women",
+      "subcategories": [
+        "Tops & T-Shirts",
+        "Knitted Tops",
+        "Blouses & Woven Shirts",
+        "Dresses",
+        "Skirts",
+        "Leggings",
+        "Jeans & Denim",
+        "Trousers",
+        "Sweatshirts & Hoodies",
+        "Activewear",
+        "Sleepwear & Loungewear"
+      ]
+    },
+    {
+      "name": "Kids",
+      "slug": "kids",
+      "subcategories": [
+        "Boys' Clothing",
+        "Girls' Clothing",
+        "T-Shirts & Tops",
+        "Shirts",
+        "Dresses",
+        "Bottomwear",
+        "Denim",
+        "Nightwear",
+        "Sweatshirts & Hoodies",
+        "School & Everyday Wear"
+      ]
+    },
+    {
+      "name": "Infants & Babywear",
+      "slug": "infants-babywear",
+      "subcategories": [
+        "Baby Bodysuits & Onesies",
+        "Rompers",
+        "Knitted Sets",
+        "Sleepwear",
+        "Tops & Bottoms Sets",
+        "Dresses",
+        "Blankets & Wraps",
+        "Baby Essentials"
+      ]
+    },
+    {
+      "name": "Knitted Garments",
+      "slug": "knitted-garments",
+      "subcategories": [
+        "Single Jersey T-Shirts",
+        "Polo Shirts",
+        "Rib Tops & Garments",
+        "Interlock Garments",
+        "Fleece Sweatshirts & Hoodies",
+        "Joggers & Track Pants",
+        "Leggings",
+        "Knitted Dresses & Tunics",
+        "Knitted Shorts",
+        "Nightwear & Loungewear",
+        "Thermal & Base Layers",
+        "Baby Knitted Sets",
+        "Knitted Sportswear",
+        "Printed & AOP Knitwear",
+        "Garment-Dyed & Washed Knitwear"
+      ]
+    },
+    {
+      "name": "Denim",
+      "slug": "denim",
+      "subcategories": [
+        "Denim Jeans",
+        "Denim Jackets",
+        "Denim Shirts",
+        "Denim Shorts & Skirts",
+        "Denim Dresses",
+        "Denim Overalls",
+        "Denim Finishes & Washes"
+      ]
+    },
+    {
+      "name": "Woven",
+      "slug": "woven",
+      "subcategories": [
+        "Woven Shirts",
+        "Woven Trousers",
+        "Woven Dresses & Tops",
+        "Cargo & Utility Wear",
+        "Shorts & Skirts",
+        "Jackets & Outerwear",
+        "Workwear",
+        "Uniforms"
+      ]
+    },
+    {
+      "name": "Home Textiles",
+      "slug": "home-textiles",
+      "subcategories": [
+        "Bed Sheets & Bedding Sets",
+        "Pillowcases & Cushion Covers",
+        "Duvet Covers",
+        "Comforters & Quilts",
+        "Blankets & Throws",
+        "Curtains & Drapes",
+        "Towels & Bath Linen",
+        "Kitchen & Table Linen",
+        "Rugs & Floor Coverings",
+        "Home Textile Sets"
+      ]
+    },
+    {
+      "name": "Activewear",
+      "slug": "activewear",
+      "subcategories": [
+        "Sportswear",
+        "Gym & Training Wear",
+        "Yoga & Studio Wear",
+        "Running & Outdoor Wear",
+        "Performance T-Shirts",
+        "Leggings & Shorts",
+        "Teamwear"
+      ]
+    },
+    {
+      "name": "Innerwear",
+      "slug": "innerwear",
+      "subcategories": [
+        "Men's Innerwear",
+        "Women's Innerwear",
+        "Kids' Innerwear",
+        "Briefs & Boxers",
+        "Vests & Camisoles",
+        "Bras & Brief Sets",
+        "Thermal Wear",
+        "Sleepwear & Loungewear"
+      ]
+    }
+  ]
+}

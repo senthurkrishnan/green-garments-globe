@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "green-garments-globe",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./"
+  },
+  "previews": {}
+}

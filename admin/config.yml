@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: senthurkrishnan/green-garments-globe
-  branch: main
+  branch: ggg-platform-redesign
   base_url: https://YOUR-CLOUDFLARE-AUTH-WORKER.workers.dev
   auth_endpoint: auth
 media_folder: assets/uploads
@@ -25,7 +25,7 @@ collections:
               - name: category
                 label: Category
                 widget: select
-                options: [Men, Women, Kids, Infants]
+                options: [Men, Women, Kids, Infants, Knitted Garments]
               - { name: image, label: Product photo, widget: image }
               - { name: description, label: Description, widget: text, required: false }
               - { name: featured, label: Featured, widget: boolean, default: false }
