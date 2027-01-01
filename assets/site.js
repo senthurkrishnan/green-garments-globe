@@ -2,7 +2,7 @@ const grid=document.getElementById("product-grid");
 const departmentGrid=document.getElementById("department-grid");
 let products=[],departments=[],filter="All",searchTerm="";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const legacyMap={"Infants & Babywear":"Infants","Men":"Men","Women":"Women","Kids":"Kids"};
+const legacyMap={"Infants & Babywear":"Infants","Men":"Men","Women":"Women","Women & Ladies":"Women","Kids":"Kids","Hangers":"Hangers"};
 const genericName=p=>{
   const name=String(p.name||"").trim();
   if(name && !/^(DSC|IMG|PXL|PHOTO|WHATSAPP|CAM|FB_IMG)[-_ ]?\d+/i.test(name))return name;
@@ -12,10 +12,10 @@ const genericName=p=>{
 };
 function renderDepartments(){
   if(!departmentGrid)return;
-  departmentGrid.innerHTML=departments.map(d=>`<button class="department-card" type="button" data-department="${esc(legacyMap[d.name]||d.name)}"><span class="department-eyebrow">GGG COLLECTION</span><strong>${esc(d.name)}</strong><span class="department-subcats">${d.subcategories.slice(0,5).map(esc).join(" · ")}</span><span class="department-explore">${["Men","Women","Kids","Infants & Babywear"].includes(d.name)?"View available samples ↗":"Explore category scope ↗"}</span></button>`).join("");
+  departmentGrid.innerHTML=departments.map(d=>`<button class="department-card" type="button" data-department="${esc(legacyMap[d.name]||d.name)}"><span class="department-eyebrow">GGG COLLECTION</span><strong>${esc(d.name)}</strong><span class="department-subcats">${d.subcategories.slice(0,5).map(esc).join(" · ")}</span><span class="department-explore">${["Men","Women","Kids","Infants & Babywear","Hangers"].includes(d.name)?"View available samples ↗":"Explore category scope ↗"}</span></button>`).join("");
   departmentGrid.querySelectorAll("[data-department]").forEach(b=>b.addEventListener("click",()=>{
     const chosen=b.dataset.department;
-    if(["Men","Women","Kids","Infants"].includes(chosen)){setFilter(chosen);document.getElementById("product-heading").textContent=chosen+" product samples";document.getElementById("product-grid").scrollIntoView({behavior:"smooth",block:"start"});}
+    if(["Men","Women","Kids","Infants","Hangers"].includes(chosen)){setFilter(chosen);document.getElementById("product-heading").textContent=chosen+" product samples";document.getElementById("product-grid").scrollIntoView({behavior:"smooth",block:"start"});}
     else if(chosen==="Knitted Garments"){
       document.getElementById("knit-costing")?.scrollIntoView({behavior:"smooth",block:"start"});
     }
@@ -55,7 +55,7 @@ function openPreview(p){
 }
 function renderProducts(){
   if(!grid)return;
-  let rows=filter==="All"?products:products.filter(p=>p.category===filter);
+  let rows=filter==="All"?products:products.filter(p=>filter==="Women"?["Women","Women & Ladies"].includes(p.category):p.category===filter);
   if(searchTerm)rows=rows.filter(p=>(genericName(p)+" "+p.id+" "+p.category+" "+(p.description||"")).toLowerCase().includes(searchTerm));
   grid.innerHTML=rows.map((p,i)=>`<article class="product-card"><button class="product-open" type="button" data-product-index="${products.indexOf(p)}" aria-label="View ${esc(genericName(p))}, style ${esc(p.id)}"><div class="product-image"><img loading="lazy" src="${esc(p.image)}" alt="${esc(genericName(p))}"></div><div class="product-meta"><h3>${esc(genericName(p))}</h3><span>${esc(p.category)}</span>${String(p.visualType||"")==="editorial-reference"||/^https?:/.test(String(p.image||""))?'<small class="editorial-tag">EDITORIAL REFERENCE</small>':""}</div><small class="product-style-code">STYLE REF. ${esc(String(p.id||"").toUpperCase())}</small></button></article>`).join("")||'<div class="catalogue-empty"><strong>No matching samples found</strong><p>Try another search or contact GGG for this product category.</p><a href="#contact">Send an enquiry ↗</a></div>';
   grid.querySelectorAll("[data-product-index]").forEach(button=>button.addEventListener("click",()=>openPreview(products[Number(button.dataset.productIndex)])));
