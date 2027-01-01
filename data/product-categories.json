@@ -65,6 +65,17 @@
       ]
     },
     {
+      "name": "Hangers",
+      "slug": "hangers",
+      "subcategories": [
+        "Garment Hangers",
+        "Apparel Display Hangers",
+        "Plastic Hangers",
+        "Clip Hangers",
+        "Custom Hangers"
+      ]
+    },
+    {
       "name": "Knitted Garments",
       "slug": "knitted-garments",
       "subcategories": [
